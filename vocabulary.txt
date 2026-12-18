@@ -1,0 +1,191 @@
+Word | Synonym | Antonym | Meaning
+ambivalent | Undecided, uncertain, hesitant | Decided, certain, resolute | দ্বিধাগ্রস্ত
+sector | Area, Zone | Center | খাত
+export | Ship out, Sell abroad | Import | রপ্তানি করা
+anachronism | Misplacement, Incongruity, Error | Chronological accuracy, Consistency | কালবৈষম্য
+affable | Friendly, Amiable, Genial | Unfriendly, Hostile, Surly | বন্ধুসুলভ
+constitutional | Legal, Statutory | Unconstitutional | সাংবিধানিক
+concept | Idea, Notion | Reality, Fact | ধারণা
+affect | Influence, Impact | Ignore | প্রভাবিত করা
+acumen | Shrewdness, Astuteness, Sharpness | Ignorance, Stupidity, Obtuseness | তীক্ষ্ণ বুদ্ধি
+consistent | Steady, Uniform | Inconsistent, Random | সঙ্গতিপূর্ণ
+create | Make, Build | Destroy, Break | তৈরি করা
+corroborate | Confirm, Verify, Validate | Contradict, Refute, Disprove | সত্যতা নিশ্চিত করা
+analyze | Examine, Study | Synthesize, Ignore | বিশ্লেষণ করা
+community | Society, Group | Individual | সম্প্রদায়
+deprecate | Disapprove, Belittle, Disparage | Praise, Endorse, Approve | অবমূল্যায়ন করা
+articulate | Eloquent, Fluent, Lucid | Inarticulate, Unintelligible, Hesitant | সুস্পষ্টভাবে প্রকাশ করতে সক্ষম
+function | Role, Purpose | Malfunction, Idleness | কাজ / কার্য
+context | Background, Setting | Isolation | প্রেক্ষাপট
+assist | Help, Aid | Hinder, Block | সাহায্য করা
+bombastic | Pompous, Grandiose, Turgid | Simple, Humble, Understated | আড়ম্বরপূর্ণ ভাষার
+diligence | Assiduousness, Industry, Care | Laziness, Negligence, Apathy | অধ্যবসায় / যত্নশীলতা
+disparate | Different, Dissimilar, Diverse | Similar, Identical, Uniform | ভিন্ন / অসমজাতীয়
+consolidate | Combine, Strengthen, Solidify | Weaken, Separate, Divide | সংহত করা
+conducive | Favorable, Helpful, Advantageous | Unfavorable, Adverse, Hindering | সহায়ক / অনুকূল
+require | Need, Demand | Offer, Give | প্রয়োজন হওয়া
+caustic | Sarcastic, Biting, Acerbic | Kind, Soothing, Gentle | তিক্ত / কটূক্তিপূর্ণ
+viable | Workable, Feasible | Unviable, Impossible | কার্যকর / বাস্তবসম্মত
+access | Entry, Admission | Exit, Rejection | প্রবেশাধিকার
+crucial | Critical, Essential, Vital | Trivial, Minor, Insignificant | অত্যন্ত গুরুত্বপূর্ণ
+assess | Evaluate, Estimate | Ignore, Neglect | মূল্যায়ন করা
+advocate | Support, Champion | Oppose, Critic | সমর্থন করা
+category | Class, Type | Whole | বিভাগ
+dilatory | Procrastinating, Slow, Tardy | Prompt, Punctual, Rapid | দেরি করে এমন
+consequence | Result, Outcome | Cause, Origin | ফলাফল
+indicate | Show, Point out | Hide, Conceal | নির্দেশ করা
+distribute | Spread, Hand out | Collect, Gather | বিতরণ করা
+structure | Frame, Format | Chaos, Disorder | কাঠামো
+aesthetic | Artistic, Beautiful, Elegant | Unattractive, Grotesque, Ugly | নান্দনিক
+diffident | Shy, Timid, Modest | Confident, Bold, Assertive | লাজুক / আত্মবিশ্বাসহীন
+destitute | Penniless, Impoverished, Poor | Wealthy, Affluent, Rich | নিঃস্ব
+capricious | Unpredictable, Fickle, Erratic | Stable, Consistent, Predictable | খামখেয়ালি
+bolster | Support, Reinforce, Strengthen | Weaken, Undermine, Discourage | শক্তিশালী করা
+delineate | Describe, Outline, Portray | Confuse, Distort, Misrepresent | বর্ণনা / রূপরেখা দেওয়া
+specific | Particular, Exact | General, Vague | নির্দিষ্ট
+estimate | Guess, Calculate | Exactness, Fact | অনুমান করা
+authority | Power, Command | Weakness, Servant | কর্তৃপক্ষ
+economy | Wealth, Finances | Poverty, Debt | অর্থনীতি
+similar | Alike, Related | Different, Unlike | অনুরূপ
+diminish | Decrease, Reduce, Lessen | Increase, Amplify, Augment | কমিয়ে দেওয়া
+assiduous | Diligent, Meticulous, Industrious | Lazy, Negligent, Careless | পরিশ্রমী
+decorum | Propriety, Etiquette, Decency | Impropriety, Rudeness, Indecency | শালীনতা
+ascertain | Determine, Discover, Verify | Misunderstand, Overlook, Ignore | নিশ্চিতভাবে জানা
+assume | Presume, Suppose | Prove, Know | ধরে নেওয়া
+chicanery | Deception, Trickery, Duplicity | Honesty, Openness, Integrity | প্রতারণা
+credit | Honor, Loan | Disgrace, Debt | কৃতিত্ব / ঋণ
+alternative | Substitute, Choice | Compulsory, Main | বিকল্প
+identify | Recognize, Locate | Misidentify, Lose | শনাক্ত করা
+disparage | Belittle, Deprecate, Underrate | Praise, Laud, Extol | হেয় করা
+aberration | Deviation, Anomaly, Irregularity | Normality, Conformity, Regularity | অস্বাভাবিক বিচ্যুতি
+debate | Argument, Discussion | Agreement | তর্ক করা
+theory | Idea, Concept | Fact, Practice | তত্ত্ব
+role | Part, Character | Reality | ভূমিকা
+collusion | Conspiracy, Complicity, Intrigue | Honesty, Transparency, Fidelity | গোপন যোগসাজশ
+conundrum | Enigma, Puzzle, Riddle | Solution, Answer, Clarity | জটিল ধাঁধা / সমস্যা
+chapter | Section, Part | Whole | অধ্যায়
+discerning | Astute, Perceptive, Sharp | Foolish, Oblivious, Undiscerning | বিচক্ষণ
+censure | Condemn, Criticize, Blame | Approval, Praise, Commendation | নিন্দা করা
+dissent | Disagree, Object, Differ | Agree, Assent, Concur | মতবিরোধ করা
+adequate | Sufficient, Enough | Inadequate, Scant | পর্যাপ্ত
+degradation | Humiliation, Debasement, Decline | Elevation, Honor, Improvement | অবনতি / অপমান
+income | Earnings, Salary | Expense, Outgo | আয়
+autonomous | Independent, Self-governing, Free | Dependent, Subjugated, Controlled | স্বায়ত্তশাসিত
+contemporary | Modern, Current, Present-day | Ancient, Old, Archaic | সমসাময়িক
+complex | Complicated, Intricate | Simple, Easy | জটিল
+deterrent | Hindrance, Obstacle, Impediment | Incentive, Encouragement, Catalyst | প্রতিরোধক
+desecrate | Profane, Violate, Defile | Sanctify, Honor, Revere | অপবিত্র করা
+denounce | Condemn, Criticize, Attack | Praise, Commend, Laud | প্রকাশ্যে নিন্দা করা
+allocate | Assign, Distribute | Keep, Hold | বরাদ্দ করা
+converge | Meet, Intersect, Coincide | Diverge, Scatter, Separate | একত্রিত হওয়া
+significant | Notable, Meaningful | Insignificant, Trivial | গুরুত্বপূর্ণ
+conspicuous | Noticeable, Prominent, Obvious | Inconspicuous, Hidden, Obscure | চোখে পড়ার মতো
+labor | Work, Toil | Leisure, Rest | শ্রম
+conjecture | Speculation, Guess, Hypothesis | Fact, Certainty, Proof | অনুমান
+derivative | Unoriginal, Imitative, Copied | Original, Unique, Innovative | অনুকরণনির্ভর
+condone | Excuse, Overlook, Forgive | Condemn, Punish, Forbid | ক্ষমা করে মেনে নেওয়া
+establish | Set up, Create | Destroy, Uproot | স্থাপন করা
+ambiguous | Vague, Obscure, Equivocal | Clear, Explicit, Definite | দ্ব্যর্থক / অস্পষ্ট
+austere | Severe, Strict, Spartan | Luxurious, Lenient, Ornate | কঠোর / অনাড়ম্বর
+disdain | Scorn, Contempt, Arrogance | Respect, Admiration, Esteem | অবজ্ঞা
+available | Accessible, Ready | Unavailable, Rare | সহজপ্রাপ্য
+complement | Supplement, Match, Round out | Contrast, Conflict, Diminish | পরিপূরক
+source | Origin, Root | Result, Outcome | উৎস
+antipathy | Hostility, Aversion, Dislike | Sympathy, Affinity, Liking | তীব্র অপছন্দ
+admonish | Chide, Scold, Reprimand | Praise, Applaud, Commend | তিরস্কার করা
+area | Region, Zone | Whole, Total | এলাকা
+adapt | Adjust, Modify | Unfit, Displace | খাপ খাইয়ে নেওয়া
+abundant | Plentiful, Ample | Scarce, Rare | প্রচুর
+debilitate | Weaken, Enfeeble, Enervate | Strengthen, Fortify, Invigorate | দুর্বল করা
+belligerent | Aggressive, Hostile, Combative | Peaceful, Amicable, Friendly | আক্রমণাত্মক
+benefit | Advantage, Profit | Disadvantage, Loss | সুবিধা
+commission | Committee, Task | Termination | কমিশন / নিয়োগ
+ameliorate | Improve, Better, Enhance | Worsen, Deteriorate, Aggravate | উন্নত করা
+achieve | Attain, Accomplish | Fail, Lose | অর্জন করা
+environment | Surroundings, Setting | Void, Vacuum | পরিবেশ
+culture | Tradition, Customs | Barbarism | সংস্কৃতি
+research | Study, Inquiry | Ignorance, Guesswork | গবেষণা
+circumspect | Cautious, Wary, Prudent | Reckless, Rash, Careless | সতর্ক / বিচক্ষণ
+apathy | Indifference, Lethargy, Unconcern | Enthusiasm, Passion, Concern | উদাসীনতা
+credulity | Gullibility, Naivety, Innocence | Skepticism, Suspicion, Cynicism | সহজে বিশ্বাস করার প্রবণতা
+respond | Reply, React | Ignore, Silence | সাড়া দেওয়া
+depict | Portray, Represent, Illustrate | Misrepresent, Hide, Conceal | চিত্রিত করা
+diatribe | Tirade, Harangue, Onslaught | Praise, Encomium, Compliment | কঠোর নিন্দামূলক বক্তৃতা
+disseminate | Spread, Circulate, Broadcast | Gather, Collect, Suppress | ছড়িয়ে দেওয়া
+compliance | Obedience, Conformity, Submission | Defiance, Resistance, Disobedience | অনুগত্য / মেনে চলা
+curtail | Reduce, Shorten, Diminish | Extend, Increase, Lengthen | কমানো / সংক্ষিপ্ত করা
+deference | Respect, Reverence, Esteem | Disrespect, Defiance, Impudence | শ্রদ্ধা / সম্মান
+factor | Element, Component | Whole, Result | উপাদান
+conciliatory | Placating, Appeasing, Pacifying | Antagonistic, Defiant, Hostile | সমঝোতামূলক
+approach | Method, Access | Retreat, Departure | পদ্ধতি / কাছে আসা
+consternation | Dismay, Distress, Anxiety | Calm, Satisfaction, Composure | হতবুদ্ধি / আতঙ্ক
+derive | Obtain, Source | Give, Create | উদ্ভূত হওয়া
+section | Part, Segment | Whole, Entirety | অংশ
+issue | Problem, Matter | Solution, Result | সমস্যা / বিষয়
+adhere | Stick, Cling, Comply | Separate, Flout, Disobey | লেগে থাকা / মেনে চলা
+consensus | Agreement, Unanimity, Accord | Disagreement, Dissent, Discord | ঐকমত্য
+castigate | Chastise, Reprimand, Punish | Praise, Laud, Reward | কঠোরভাবে তিরস্কার করা
+academic | Educational, Scholarly | Non-academic | শিক্ষাগত
+complacent | Smug, Self-satisfied, Unconcerned | Anxious, Humble, Dissatisfied | আত্মতুষ্ট
+culpable | Guilty, Blameworthy, Censurable | Innocent, Blameless, Laudable | দোষী
+belie | Contradict, Misrepresent, Deny | Prove, Verify, Affirm | মিথ্যা প্রমাণ করা / আড়াল করা
+cursory | Superficial, Brief, Hasty | Thorough, Detailed, Meticulous | উপর-উপর / অগভীর
+contentious | Disputatious, Argumentative, Controversial | Peaceable, Agreeable, Harmonious | বিতর্কপ্রবণ
+affluent | Wealthy, Rich, Prosperous | Poor, Impoverished, Destitute | ধনী
+devoid | Lacking, Empty, Vacant | Full, Teeming, Complete | শূন্য / বঞ্চিত
+convivial | Sociable, Festive, Genial | Gloomy, Unsociable, Solitary | আড্ডাপ্রিয় / প্রফুল্ল
+connoisseur | Expert, Authority, Specialist | Amateur, Novice, Ignoramus | বিশেষজ্ঞ / রসজ্ঞ
+demagogue | Agitator, Firebrand, Rabble-rouser | Peacemaker, Conciliator, Statesman | উসকানিদাতা নেতা
+arbitrary | Random, Subjective, Capricious | Rational, Reasoned, Objective | খামখেয়ালি / স্বেচ্ছাচারী
+individual | Personal, Single | Collective, Group | ব্যক্তি / স্বতন্ত্র
+define | Explain, Describe | Confuse, Distort | সংজ্ঞায়িত করা
+decline | Decrease, Fall | Increase, Rise | হ্রাস পাওয়া
+demonstrate | Show, Prove | Hide, Conceal | প্রদর্শন করা
+confluence | Convergence, Junction, Meeting | Divergence, Separation, Split | মিলন / সঙ্গম
+criterion | Standard, Benchmark, Measure | Fancy, Guess, Probability | মানদণ্ড
+digress | Deviate, Stray, Wander | Stay on track, Continue, Persist | প্রসঙ্গান্তরে যাওয়া
+acquire | Gain, Get | Lose, Give | অর্জন করা
+audacious | Bold, Daring, Intrepid | Timid, Cowardly, Cautious | দুঃসাহসী
+cogent | Convincing, Compelling, Persuasive | Unconvincing, Weak, Ineffective | যুক্তিসংগত ও বিশ্বাসযোগ্য
+astute | Shrewd, Clever, Sharp | Foolish, Naive, Slow | চতুর / বিচক্ষণ
+adverse | Unfavorable, Hostile, Disadvantageous | Favorable, Beneficial, Advantageous | প্রতিকূল
+deride | Mock, Ridicule, Scoff | Praise, Respect, Admire | উপহাস করা
+discrepancy | Inconsistency, Divergence, Disparity | Consistency, Agreement, Harmony | অমিল / অসংগতি
+dearth | Scarcity, Shortage, Lack | Abundance, Surfeit, Plenty | অভাব
+conclude | Finish, End | Start, Begin | উপসংহার টানা
+administration | Management, Control | Disorder | প্রশাসন
+chronological | Sequential, Ordered, Consecutive | Random, Jumbled, Disordered | কালানুক্রমিক
+benevolent | Kind, Charitable, Generous | Malevolent, Cruel, Selfish | দয়ালু
+deleterious | Harmful, Toxic, Detrimental | Beneficial, Healthy, Advantageous | ক্ষতিকর
+finance | Funding, Money | Bankruptcy | অর্থায়ন
+conduct | Manage, Direct | Mismanage | পরিচালনা করা
+avarice | Greed, Cupidity, Rapacity | Generosity, Philanthropy, Altruism | লোভ
+amiable | Cordial, Affable, Pleasant | Rude, Hostile, Disagreeable | অমায়িক
+chauvinism | Jingoism, Zealotry, Narrow-mindedness | Impartiality, Internationalism | অন্ধ পক্ষপাত / উগ্র জাতীয়তাবাদ
+candid | Frank, Honest, Outspoken | Insincere, Guarded, Deceitful | খোলামেলা / অকপট
+didactic | Instructional, Educational, Moralizing | Uninformative, Uninstructive | শিক্ষামূলক
+brevity | Conciseness, Shortness, Succinctness | Verbosity, Prolixity, Lengthiness | সংক্ষিপ্ততা
+formula | Method, Recipe | Chaos, Disorder | সূত্র
+discord | Disagreement, Conflict, Strife | Harmony, Agreement, Accord | মতবিরোধ
+anomalous | Abnormal, Atypical, Peculiar | Normal, Typical, Standard | অস্বাভাবিক
+construct | Build, Create | Destroy, Demolish | নির্মাণ করা
+component | Part, Element | Whole | উপাদান
+benign | Harmless, Gentle, Favorable | Malignant, Harmful, Hostile | ক্ষতিকর নয় / মৃদু
+archaic | Obsolete, Ancient, Outdated | Modern, Current, Contemporary | সেকেলে
+banal | Trite, Commonplace, Mundane | Original, Fresh, Innovative | গতানুগতিক
+data | Information, Facts | Vagueness | উপাত্ত
+interpret | Explain, Translate | Misunderstand, Confuse | ব্যাখ্যা করা
+contract | Agreement, Deal | Disagreement, Breach | চুক্তি
+accurate | Precise, Correct | Inaccurate, Wrong | সঠিক
+catalyst | Stimulus, Spark, Instigator | Inhibitor, Deterrent, Hindrance | পরিবর্তনের উদ্দীপক
+amalgamate | Combine, Merge, Blend | Separate, Divide, Split | একত্রিত করা
+cynic | Skeptic, Pessimist, Doubter | Optimist, Believer, Idealist | নৈরাশ্যবাদী / সন্দেহপ্রবণ ব্যক্তি
+cacophony | Discord, Harshness, Noise | Harmony, Melody, Euphony | কর্কশ শব্দ
+coalesce | Merge, Unite, Fuse | Separate, Divide, Split | একীভূত হওয়া
+deplore | Lament, Regret, Mourn | Rejoice, Applaud, Celebrate | গভীর দুঃখ / নিন্দা প্রকাশ করা
+evidence | Proof, Clue | Disproof, Denial | প্রমাণ
+aspect | Side, Feature | Whole | দিক / রূপ
+augment | Increase, Supplement, Enlarge | Decrease, Diminish, Reduce | বৃদ্ধি করা
+desiccated | Dried, Dehydrated, Parched | Moist, Wet, Hydrated | শুকিয়ে যাওয়া
+abstain | Refrain, Withhold, Eschew | Indulge, Partake, Consume | বিরত থাকা
+consume | Use, Eat | Save, Produce | ভোগ করা / ব্যয় করা
