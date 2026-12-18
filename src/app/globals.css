@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+/* IELTSMINE design system – "dig deep, find gems": ink navy, gem teal, gold ore on warm paper. */
+@theme {
+  --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
+  --font-sans: var(--font-jakarta), var(--font-bengali), ui-sans-serif, system-ui, sans-serif;
+  --font-bengali: var(--font-bengali), var(--font-jakarta), sans-serif;
+
+  --color-paper: #f8f5ee;
+  --color-paper-2: #f0ece1;
+  --color-ink-950: #07131f;
+  --color-ink-900: #0b1b2b;
+  --color-ink-800: #12293f;
+  --color-ink-700: #1d3a56;
+  --color-ink-500: #4b6178;
+  --color-ink-400: #71859a;
+  --color-ink-200: #cdd6df;
+  --color-ink-100: #e4e9ee;
+
+  --color-gem-50: #e9fbf7;
+  --color-gem-100: #c9f5ec;
+  --color-gem-200: #93e8d8;
+  --color-gem-300: #55d3bf;
+  --color-gem-400: #22b8a4;
+  --color-gem-500: #0f9a8a;
+  --color-gem-600: #0b7c71;
+  --color-gem-700: #0c635b;
+
+  --color-ore-100: #fdf0cc;
+  --color-ore-300: #f8d36e;
+  --color-ore-400: #f3bd3a;
+  --color-ore-500: #e5a50f;
+  --color-ore-600: #b97f05;
+
+  --color-ruby-50: #fff1f2;
+  --color-ruby-200: #fecdd3;
+  --color-ruby-500: #e11d48;
+  --color-ruby-700: #9f1239;
+
+  --shadow-card: 0 1px 0 rgba(7, 19, 31, 0.04), 0 8px 24px -12px rgba(7, 19, 31, 0.18);
+  --shadow-lift: 0 2px 0 rgba(7, 19, 31, 0.04), 0 18px 40px -16px rgba(7, 19, 31, 0.28);
+
+  --animate-rise: rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-shimmer: shimmer 1.6s linear infinite;
+  --animate-pop: pop 0.25s cubic-bezier(0.22, 1, 0.36, 1) both;
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-10px) rotate(2deg); }
+  }
+  @keyframes shimmer {
+    from { background-position: 200% 0; }
+    to { background-position: -200% 0; }
+  }
+  @keyframes pop {
+    from { opacity: 0; transform: scale(0.96); }
+    to { opacity: 1; transform: scale(1); }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink-900);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    /* Never allow sideways page scroll on small screens; `clip` keeps position: sticky working. */
+    overflow-x: clip;
+    overflow-wrap: break-word;
+  }
+  a, button, summary, label, select, [role="tab"], [role="radio"] {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+  ::selection { background: var(--color-gem-200); color: var(--color-ink-950); }
+  :focus-visible { outline: 3px solid var(--color-gem-400); outline-offset: 2px; border-radius: 8px; }
+}
+
+@layer components {
+  .bn { font-family: var(--font-bengali); }
+  .gem-clip { clip-path: polygon(50% 0%, 100% 38%, 82% 100%, 18% 100%, 0% 38%); }
+  .dot-grid {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+  .dot-grid-dark {
+    background-image: radial-gradient(rgba(7, 19, 31, 0.08) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+  .skeleton {
+    background: linear-gradient(90deg, var(--color-ink-100) 25%, var(--color-paper-2) 50%, var(--color-ink-100) 75%);
+    background-size: 200% 100%;
+    animation: var(--animate-shimmer);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
