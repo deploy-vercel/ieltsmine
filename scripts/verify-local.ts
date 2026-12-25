@@ -2,6 +2,7 @@
  * Offline end-to-end check of the real server code against an in-memory Postgres (PGlite).
  * No Neon credentials needed: npx tsx scripts/verify-local.ts
  */
+import { readdirSync } from "node:fs";
 import path from "node:path";
 import { PGlite } from "@electric-sql/pglite";
 
@@ -27,8 +28,9 @@ async function main() {
 
   const m1 = await runMigrations();
   const m2 = await runMigrations();
-  check("migrations apply", m1.applied.length === 6, m1.applied.join(", "));
-  check("migrations are idempotent", m2.applied.length === 0 && m2.skipped.length === 6);
+  const migrationCount = readdirSync(path.join(process.cwd(), "db", "migrations")).filter((f) => f.endsWith(".sql")).length;
+  check("migrations apply", m1.applied.length === migrationCount, `${m1.applied.length} of ${migrationCount}`);
+  check("migrations are idempotent", m2.applied.length === 0 && m2.skipped.length === migrationCount);
 
   const file = path.resolve(process.cwd(), "vocabulary.txt");
   const first = await importVocabularyFile(file);

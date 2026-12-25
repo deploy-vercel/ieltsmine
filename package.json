@@ -10,7 +10,12 @@
     "typecheck": "tsc --noEmit",
     "db:migrate": "tsx scripts/migrate.ts",
     "db:import": "tsx scripts/import-vocabulary.ts",
-    "db:setup": "tsx scripts/migrate.ts && tsx scripts/import-vocabulary.ts",
+    "db:import:reading2": "tsx scripts/import-vocabulary.ts vocabulary-reading2.txt --skip-existing",
+    "db:import:ielts500": "tsx scripts/import-vocabulary.ts vocabulary-ielts-synonyms.txt --fill-gaps",
+    "db:import:gapfill": "tsx scripts/import-vocabulary.ts vocabulary-gap-fill.txt --fill-gaps",
+    "db:import:expressions": "tsx scripts/import-expressions.ts",
+    "db:import:connectors": "tsx scripts/import-connectors.ts",
+    "db:setup": "tsx scripts/migrate.ts && tsx scripts/import-vocabulary.ts && tsx scripts/import-vocabulary.ts vocabulary-reading2.txt --skip-existing && tsx scripts/import-vocabulary.ts vocabulary-ielts-synonyms.txt --fill-gaps && tsx scripts/import-vocabulary.ts vocabulary-gap-fill.txt --fill-gaps && tsx scripts/import-expressions.ts && tsx scripts/import-connectors.ts",
     "verify:local": "tsx scripts/verify-local.ts"
   },
   "dependencies": {

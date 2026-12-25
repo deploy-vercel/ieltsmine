@@ -189,3 +189,404 @@ augment | Increase, Supplement, Enlarge | Decrease, Diminish, Reduce | বৃদ
 desiccated | Dried, Dehydrated, Parched | Moist, Wet, Hydrated | শুকিয়ে যাওয়া
 abstain | Refrain, Withhold, Eschew | Indulge, Partake, Consume | বিরত থাকা
 consume | Use, Eat | Save, Produce | ভোগ করা / ব্যয় করা
+consist | Comprise, Contain, Include | Exclude, Omit, Lack | গঠিত হওয়া
+constitute | Form, Compose, Establish | Dissolve, Destroy, Abolish | গঠন করা
+evident | Obvious, Clear, Apparent | Unclear, Hidden, Obscure | স্পষ্ট
+involve | Engage, Include, Entail | Exclude, Omit, Disengage | জড়িত করা
+legal | Lawful, Legitimate, Permissible | Illegal, Unlawful, Forbidden | আইনগত
+legislate | Make laws, Enact, Constitute | Repeal, Abolish, Revoke | আইন প্রণয়ন করা
+major | Main, Key, Primary | Minor, Trivial, Secondary | প্রধান
+method | Approach, Technique, Procedure | Chaos, Disorder, Randomness | পদ্ধতি
+occur | Happen, Take place, Arise | Cease, Stop, Fail | সংঘটিত হওয়া
+percent | Rate, Ratio, Proportion | Whole, Entirety, Total | শতকরা হার
+period | Duration, Span, Interval | Moment, Instant, Point | সময়কাল
+policy | Rule, Principle, Guideline | Improvisation, Chaos, Disorder | নীতি
+principle | Rule, Belief, Doctrine | Exception, Inconsistency, Hypocrisy | মূলনীতি
+proceed | Continue, Advance, Progress | Stop, Halt, Retreat | এগিয়ে যাওয়া
+process | Procedure, System, Mechanism | Result, Outcome, Product | প্রক্রিয়া
+vary | Change, Differ, Fluctuate | Stay the same, Remain, Stabilize | পরিবর্তিত হওয়া
+appropriate | Suitable, Proper, Fitting | Inappropriate, Unsuitable, Improper | উপযুক্ত
+compute | Calculate, Count, Reckon | Guess, Estimate, Ignore | হিসাব করা
+consequent | Resulting, Following, Subsequent | Preceding, Prior, Causal | ফলস্বরূপ
+design | Plan, Draft, Outline | Destroy, Muddle, Improvise | নকশা করা
+distinct | Different, Separate, Unique | Similar, Alike, Vague | পৃথক
+element | Component, Part, Unit | Whole, Entirety, Compound | উপাদান
+equate | Balance, Compare, Match | Differentiate, Distinguish, Contrast | সমান করা
+evaluate | Assess, Judge, Appraise | Ignore, Neglect, Overlook | মূল্যায়ন করা
+feature | Characteristic, Trait, Attribute | Flaw, Absence, Whole | বৈশিষ্ট্য
+final | Ultimate, Last, Concluding | First, Initial, Opening | চূড়ান্ত
+focus | Concentrate, Center, Direct | Distract, Ignore, Scatter | মনোযোগ দেওয়া
+impact | Effect, Influence, Impression | Cause, Irrelevance, Insignificance | প্রভাব
+injure | Harm, Hurt, Damage | Heal, Cure, Protect | আঘাত করা
+institute | Organization, Establishment, Foundation | Individual, Dissolution, Abolition | প্রতিষ্ঠান
+invest | Fund, Finance, Put in | Withdraw, Squander, Spend | বিনিয়োগ করা
+item | Object, Thing, Article | Whole, Collection, Set | আইটেম/বস্তু
+journal | Magazine, Publication, Periodical | Novel, Fiction, Blank page | জার্নাল
+maintain | Preserve, Sustain, Continue | Abandon, Neglect, Discontinue | বজায় রাখা
+normal | Usual, Regular, Standard | Abnormal, Unusual, Irregular | স্বাভাবিক
+obtain | Get, Acquire, Procure | Lose, Forfeit, Give up | পাওয়া
+participate | Join, Engage, Take part | Withdraw, Abstain, Refrain | অংশগ্রহণ করা
+perceive | Sense, Realize, Recognize | Ignore, Overlook, Misunderstand | উপলব্ধি করা
+positive | Optimistic, Hopeful, Encouraging | Negative, Pessimistic, Discouraging | ইতিবাচক
+potential | Possible, Likely, Prospective | Impossible, Actual, Unlikely | সম্ভাব্য
+previous | Former, Earlier, Prior | Next, Following, Subsequent | পূর্ববর্তী
+primary | Main, Principal, Initial | Secondary, Minor, Subordinate | প্রাথমিক
+purchase | Buy, Acquire, Obtain | Sell, Vend, Dispose | ক্রয় করা
+range | Scope, Span, Spectrum | Point, Single item, Limit | পরিসর
+region | Area, District, Territory | Point, Whole, Globe | অঞ্চল
+regulate | Control, Manage, Supervise | Deregulate, Neglect, Free | নিয়ন্ত্রণ করা
+relevant | Appropriate, Pertinent, Suitable | Irrelevant, Unrelated, Inappropriate | প্রাসঙ্গিক
+resource | Supply, Asset, Reserve | Deficit, Shortage, Liability | সম্পদ
+restrict | Limit, Confine, Constrain | Free, Liberate, Allow | সীমাবদ্ধ করা
+secure | Safe, Protected, Guarded | Insecure, Vulnerable, Exposed | নিরাপদ
+seek | Search, Look for, Pursue | Avoid, Shun, Ignore | খোঁজা
+select | Choose, Pick, Elect | Reject, Discard, Refuse | নির্বাচন করা
+site | Location, Place, Spot | Everywhere, Nowhere, Void | স্থান
+strategy | Plan, Tactic, Method | Improvisation, Chaos, Aimlessness | কৌশল
+survey | Study, Research, Examination | Ignore, Neglect, Guess | জরিপ
+text | Written material, Passage, Content | Image, Speech, Illustration | পাঠ্য
+tradition | Custom, Practice, Heritage | Innovation, Novelty, Modernity | ঐতিহ্য
+transfer | Move, Shift, Relocate | Keep, Retain, Stay | স্থানান্তর করা
+circumstance | Situation, Condition, State | Cause, Constant, Certainty | পরিস্থিতি
+comment | Remark, Observation, Statement | Silence, Ignore, Suppress | মন্তব্য
+compensate | Reimburse, Repay, Redress | Penalize, Fine, Deprive | ক্ষতিপূরণ করা
+consent | Approval, Agreement, Permission | Refusal, Dissent, Objection | সম্মতি
+considerable | Significant, Substantial, Important | Insignificant, Small, Negligible | উল্লেখযোগ্য
+constant | Continuous, Steady, Unchanging | Variable, Changing, Irregular | স্থায়ী
+constrain | Restrict, Limit, Confine | Free, Liberate, Release | বাধ্য করা
+contribution | Donation, Offering, Input | Withdrawal, Taking, Deprivation | অবদান
+convene | Assemble, Gather, Meet | Disperse, Scatter, Adjourn | সমবেত হওয়া
+coordinate | Organize, Harmonize, Align | Disorganize, Disrupt, Confuse | সমন্বয় করা
+core | Central, Main, Primary | Peripheral, Outer, Secondary | মূল
+corporate | Business, Company, Enterprise | Individual, Personal, Private | কর্পোরেট
+correspond | Match, Agree, Relate | Differ, Disagree, Conflict | মিলে যাওয়া
+criteria | Standard, Benchmark, Norm | Exception, Whim, Randomness | মানদণ্ড
+deduce | Conclude, Infer, Reason | Guess, Assume blindly, Ignore | সিদ্ধান্তে পৌঁছানো
+document | Record, Paper, Report | Rumor, Verbal claim, Hearsay | নথি
+dominant | Leading, Primary, Prevailing | Subordinate, Minor, Weak | প্রধান
+emphasis | Stress, Importance, Priority | Neglect, Disregard, Indifference | জোর
+ensure | Guarantee, Secure, Assure | Endanger, Jeopardize, Risk | নিশ্চিত করা
+exclude | Omit, Leave out, Eliminate | Include, Admit, Add | বাদ দেওয়া
+framework | Structure, System, Scheme | Chaos, Disorder, Void | কাঠামো
+fund | Money, Capital, Resources | Debt, Deficit, Lack | তহবিল
+illustrate | Explain, Demonstrate, Clarify | Confuse, Obscure, Conceal | ব্যাখ্যা করা
+immigration | Migration, Relocation, Resettlement | Emigration, Departure, Exodus | অভিবাসন
+initial | First, Early, Preliminary | Final, Last, Concluding | প্রাথমিক
+instance | Example, Occasion, Case | Rule, Generality, Norm | উদাহরণ
+interact | Communicate, Engage, Connect | Ignore, Isolate, Withdraw | যোগাযোগ করা
+justify | Defend, Support, Validate | Condemn, Refute, Criticize | সঠিকতা প্রমাণ করা
+layer | Level, Tier, Stratum | Whole, Core, Entirety | স্তর
+link | Connection, Bond, Tie | Separation, Disconnection, Break | সংযোগ
+location | Place, Position, Site | Nowhere, Void, Displacement | স্থান
+maximize | Increase, Amplify, Enhance | Minimize, Reduce, Decrease | সর্বোচ্চ করা
+minor | Small, Lesser, Secondary | Major, Significant, Important | ছোট
+negative | Pessimistic, Unfavorable, Adverse | Positive, Optimistic, Favorable | নেতিবাচক
+outcome | Result, Consequence, Effect | Cause, Origin, Source | ফলাফল
+partnership | Association, Collaboration, Alliance | Rivalry, Competition, Isolation | অংশীদারিত্ব
+philosophy | Belief, Theory, Ideology | Practice, Action, Fact | দর্শন
+physical | Bodily, Material, Tangible | Mental, Spiritual, Abstract | শারীরিক
+proportion | Ratio, Fraction, Part | Whole, Imbalance, Disproportion | অনুপাত
+publish | Release, Issue, Distribute | Suppress, Withhold, Conceal | প্রকাশ করা
+reaction | Response, Reply, Effect | Action, Initiative, Stimulus | প্রতিক্রিয়া
+register | Record, Enroll, Sign up | Withdraw, Cancel, Erase | নিবন্ধন করা
+rely | Depend, Count on, Trust | Distrust, Doubt, Mistrust | নির্ভর করা
+remove | Eliminate, Take away, Eradicate | Add, Install, Insert | সরিয়ে ফেলা
+scheme | Plan, Program, Strategy | Chaos, Accident, Improvisation | পরিকল্পনা
+sequence | Order, Succession, Series | Disorder, Chaos, Jumble | ক্রম
+sex | Gender, Male or Female, Sexual identity | Neutrality, Asexuality, Unisex | লিঙ্গ
+shift | Move, Change, Transfer | Stay, Remain, Stabilize | স্থানান্তর
+specify | State, Define, Indicate | Generalize, Blur, Conceal | নির্দিষ্ট করা
+sufficient | Enough, Adequate, Ample | Insufficient, Inadequate, Scarce | যথেষ্ট
+task | Duty, Assignment, Job | Leisure, Rest, Idleness | কাজ
+technical | Specialized, Scientific, Mechanical | General, Simple, Nontechnical | প্রযুক্তিগত
+technique | Method, Skill, Procedure | Clumsiness, Incompetence, Chaos | কৌশল
+technology | Machinery, Equipment, Innovation | Primitiveness, Tradition, Manual labor | প্রযুক্তি
+valid | Legitimate, Lawful, Acceptable | Invalid, Void, Unacceptable | বৈধ
+volume | Amount, Quantity, Mass | Emptiness, Void, Scarcity | পরিমাণ
+annual | Yearly, Every year, Per annum | Daily, Monthly, Occasional | বার্ষিক
+apparent | Obvious, Clear, Evident | Hidden, Unclear, Obscure | সুস্পষ্ট
+approximate | Rough, Estimated, Near | Exact, Precise, Accurate | আনুমানিক
+attitude | Outlook, Perspective, View | Indifference, Apathy, Neutrality | মনোভাব
+attribute | Characteristic, Trait, Feature | Flaw, Whole, Absence | বৈশিষ্ট্য
+civil | Public, Community, Civic | Military, Private, Criminal | নাগরিক
+code | Rule, System, Set of laws | Chaos, Anarchy, Lawlessness | কোড/নিয়ম
+commit | Promise, Pledge, Bind | Break, Betray, Renounce | অঙ্গীকার করা
+communicate | Convey, Express, Talk | Withhold, Conceal, Stay silent | যোগাযোগ করা
+concentrate | Focus, Center, Direct | Distract, Scatter, Disperse | মনোযোগ কেন্দ্রীভূত করা
+confer | Consult, Discuss, Advise | Ignore, Withhold, Disregard | পরামর্শ করা
+contrast | Difference, Dissimilarity, Opposition | Similarity, Likeness, Resemblance | বৈপরীত্য
+cycle | Rotation, Sequence, Period | Straight line, Randomness, Interruption | চক্র
+domestic | Internal, Home-based, Local | Foreign, International, Wild | অভ্যন্তরীণ
+emerge | Appear, Arise, Surface | Disappear, Vanish, Recede | আবির্ভূত হওয়া
+error | Mistake, Fault, Flaw | Accuracy, Correctness, Precision | ত্রুটি
+ethnic | Racial, Cultural, Indigenous | Universal, Mainstream, Global | জাতিগত
+goal | Aim, Target, Objective | Aimlessness, Start, Means | লক্ষ্য
+grant | Award, Bestow, Give | Deny, Refuse, Withhold | প্রদান করা
+hence | Therefore, Thus, Consequently | Previously, Formerly, Although | অতএব
+hypothesis | Assumption, Theory, Proposition | Fact, Proof, Certainty | অনুমান
+implement | Execute, Apply, Enforce | Neglect, Abandon, Ignore | বাস্তবায়ন করা
+imply | Suggest, Indicate, Hint | State, Declare, Specify | ইঙ্গিত করা
+integrate | Combine, Merge, Incorporate | Separate, Segregate, Divide | সংযুক্ত করা
+internal | Inside, Inner, Interior | External, Outer, Exterior | অভ্যন্তরীণ
+investigate | Examine, Inquire, Inspect | Ignore, Neglect, Overlook | তদন্ত করা
+job | Employment, Occupation, Profession | Unemployment, Leisure, Retirement | কাজ/চাকরি
+label | Tag, Mark, Brand | Unmark, Remove, Leave blank | লেবেল
+mechanism | System, Process, Method | Chaos, Randomness, Accident | প্রক্রিয়া/কৌশল
+obvious | Clear, Evident, Apparent | Hidden, Obscure, Unclear | স্পষ্ট
+occupy | Take, Seize, Hold | Vacate, Leave, Abandon | দখল করা
+option | Alternative, Choice, Possibility | Obligation, Necessity, Compulsion | বিকল্প
+output | Production, Yield, Result | Input, Consumption, Investment | উৎপাদন
+overall | General, Total, Comprehensive | Specific, Partial, Particular | সামগ্রিক
+predict | Forecast, Foresee, Anticipate | Recall, Remember, Ignore | ভবিষ্যদ্বাণী করা
+principal | Main, Chief, Primary | Minor, Secondary, Subordinate | প্রধান
+prior | Previous, Earlier, Former | Subsequent, Later, Following | পূর্ববর্তী
+professional | Expert, Specialist, Skilled | Amateur, Unskilled, Novice | পেশাদার
+project | Plan, Scheme, Program | Idleness, Neglect, Abandonment | প্রকল্প
+promote | Encourage, Support, Boost | Hinder, Demote, Suppress | উন্নীত করা
+resolve | Settle, Solve, Fix | Complicate, Worsen, Prolong | সমাধান করা
+retain | Keep, Maintain, Preserve | Release, Lose, Discard | ধরে রাখা
+series | Sequence, Set, Succession | Single item, Disorder, Jumble | সিরিজ
+statistic | Data, Figure, Information | Guess, Anecdote, Speculation | পরিসংখ্যান
+status | Position, Rank, Standing | Obscurity, Insignificance, Disgrace | অবস্থা
+stress | Pressure, Tension, Strain | Relaxation, Calm, Ease | চাপ
+subsequent | Following, Later, Next | Previous, Earlier, Preceding | পরবর্তী
+sum | Total, Amount, Aggregate | Part, Fraction, Difference | মোট
+summary | Synopsis, Abstract, Outline | Detail, Elaboration, Full text | সারাংশ
+undertake | Take on, Assume, Handle | Refuse, Decline, Avoid | দায়িত্ব নেওয়া
+academy | Institute, School, College | Workplace, Home, Street | একাডেমি
+adjust | Adapt, Modify, Alter | Fix, Freeze, Maintain | সমন্বয় করা
+alter | Change, Modify, Adjust | Preserve, Maintain, Keep | পরিবর্তন করা
+amend | Revise, Modify, Edit | Keep, Retain, Leave unchanged | সংশোধন করা
+aware | Conscious, Mindful, Alert | Unaware, Ignorant, Oblivious | সচেতন
+capacity | Ability, Capability, Competence | Inability, Incapacity, Incompetence | সক্ষমতা
+challenge | Obstacle, Test, Difficulty | Ease, Help, Support | চ্যালেঞ্জ
+clause | Section, Article, Provision | Whole, Entire document, Body | ধারা
+compound | Mixture, Combination, Blend | Element, Part, Simple substance | যৌগ
+conflict | Clash, Dispute, Struggle | Peace, Harmony, Agreement | সংঘর্ষ
+consult | Advise, Confer, Discuss | Ignore, Dictate, Disregard | পরামর্শ করা
+contact | Communication, Connection, Link | Isolation, Separation, Disconnection | যোগাযোগ
+discrete | Separate, Distinct, Individual | Connected, Joined, Combined | পৃথক
+draft | Outline, Sketch, Plan | Final version, Finished copy, Final | খসড়া
+enable | Allow, Empower, Facilitate | Prevent, Disable, Hinder | সক্ষম করা
+energy | Power, Force, Vitality | Weakness, Lethargy, Fatigue | শক্তি
+enforce | Implement, Impose, Apply | Waive, Neglect, Relax | বলপ্রয়োগ করে কার্যকর করা
+entity | Being, Organism, Creature | Nothing, Void, Nonentity | সত্তা
+equivalent | Equal, Similar, Comparable | Different, Unequal, Dissimilar | সমতুল্য
+evolve | Develop, Progress, Advance | Regress, Stagnate, Remain | বিকশিত হওয়া
+expand | Enlarge, Extend, Broaden | Shrink, Contract, Reduce | সম্প্রসারণ করা
+expose | Reveal, Uncover, Disclose | Hide, Cover, Conceal | উন্মুক্ত করা
+external | Outside, Outer, Exterior | Internal, Inner, Interior | বাহ্যিক
+facilitate | Assist, Help, Promote | Hinder, Obstruct, Impede | সহজ করা
+fundamental | Basic, Primary, Essential | Secondary, Minor, Superficial | মৌলিক
+generate | Produce, Create, Cause | Destroy, Prevent, Consume | উৎপন্ন করা
+generation | Age group, Peer group, Cohort | Individual, Ancestor, Descendant | প্রজন্ম
+image | Picture, Representation, Illustration | Reality, Object, Original | চিত্র
+liberal | Open-minded, Tolerant, Progressive | Conservative, Intolerant, Narrow-minded | উদার
+license | Permit, Authorization, Certification | Ban, Prohibition, Prevent | লাইসেন্স
+logic | Reasoning, Rationality, Sense | Nonsense, Illogic, Irrationality | যুক্তি
+marginal | Minor, Slight, Insignificant | Central, Major, Significant | সামান্য
+medical | Healthcare, Clinical, Therapeutic | Non-medical, Harmful, Unhealthy | চিকিৎসা সংক্রান্ত
+mental | Psychological, Cognitive, Intellectual | Physical, Bodily, Material | মানসিক
+modify | Change, Alter, Adjust | Preserve, Maintain, Keep | পরিবর্তন করা
+monitor | Supervise, Observe, Watch | Ignore, Neglect, Overlook | তদারকি করা
+network | System, Web, Connection | Isolation, Individual, Separation | নেটওয়ার্ক
+notion | Idea, Belief, Concept | Fact, Reality, Certainty | ধারণা
+objective | Goal, Aim, Purpose | Subjective, Biased, Aimlessness | উদ্দেশ্য
+orient | Align, Position, Adapt | Disorient, Confuse, Misalign | দিকনির্দেশ করা
+perspective | Viewpoint, Outlook, Angle | Blindness, Ignorance, Bias | দৃষ্টিভঙ্গি
+precise | Exact, Accurate, Definite | Vague, Imprecise, Inexact | সুনির্দিষ্ট
+prime | Main, Principal, Key | Minor, Secondary, Inferior | প্রধান
+psychology | Study of mind, Behavior science, Mental science | Physiology, Body science, Physical science | মনোবিজ্ঞান
+pursue | Chase, Follow, Seek | Abandon, Avoid, Give up | অনুসরণ করা
+reject | Refuse, Decline, Dismiss | Accept, Approve, Welcome | প্রত্যাখ্যান করা
+revenue | Income, Earnings, Proceeds | Expense, Cost, Expenditure | রাজস্ব
+stable | Steady, Secure, Balanced | Unstable, Unsteady, Volatile | স্থিতিশীল
+style | Fashion, Manner, Method | Formlessness, Disorder, Sloppiness | রীতিনীতি
+substitute | Replacement, Alternative, Proxy | Original, Genuine, Real thing | বিকল্প
+sustain | Maintain, Support, Continue | Abandon, Destroy, Discontinue | বজায় রাখা
+symbol | Sign, Emblem, Representation | Reality, Object, Thing itself | প্রতীক
+target | Aim, Goal, Objective | Miss, Aimlessness, Deviation | লক্ষ্য
+transit | Transport, Movement, Passage | Stillness, Standstill, Halt | পরিবহন
+trend | Tendency, Movement, Drift | Exception, Anomaly, Stagnation | প্রবণতা
+version | Edition, Form, Variant | Original, Prototype, Source | সংস্করণ
+welfare | Well-being, Benefit, Good | Harm, Misery, Hardship | কল্যাণ
+abstract | Conceptual, Theoretical, Intangible | Concrete, Real, Tangible | বিমূর্ত
+acknowledge | Admit, Recognize, Accept | Deny, Ignore, Reject | স্বীকার করা
+aggregate | Total, Sum, Collection | Part, Individual, Fraction | সমষ্টি
+assign | Appoint, Allocate, Designate | Withhold, Dismiss, Remove | নির্ধারণ করা
+attach | Connect, Fasten, Join | Detach, Separate, Remove | সংযুক্ত করা
+author | Writer, Creator, Originator | Reader, Audience, Copier | লেখক
+bond | Connection, Tie, Link | Separation, Division, Break | বন্ধন
+brief | Short, Concise, Summary | Long, Lengthy, Detailed | সংক্ষিপ্ত
+calculate | Compute, Estimate, Figure | Guess, Ignore, Miscalculate | হিসাব করা
+cease | Stop, Halt, Discontinue | Begin, Start, Continue | থামানো
+clarify | Explain, Elucidate, Simplify | Confuse, Obscure, Complicate | স্পষ্ট করা
+classify | Categorize, Arrange, Organize | Mix up, Jumble, Confuse | শ্রেণীবদ্ধ করা
+cohesion | Unity, Bond, Connection | Division, Disunity, Fragmentation | ঐক্য
+collapse | Fall, Breakdown, Crumble | Rise, Build, Strengthen | পতন
+combine | Merge, Unite, Join | Separate, Divide, Split | একত্রিত করা
+compare | Contrast, Match, Relate | Confuse, Ignore, Disregard | তুলনা করা
+compete | Contest, Rival, Challenge | Cooperate, Collaborate, Yield | প্রতিযোগিতা করা
+comprehend | Understand, Grasp, Perceive | Misunderstand, Misinterpret, Confuse | বোঝা
+condition | Term, Requirement, Situation | Freedom, Exemption, Unconditional state | শর্ত
+confirm | Verify, Validate, Affirm | Deny, Contradict, Refute | নিশ্চিত করা
+conform | Comply, Obey, Follow | Rebel, Deviate, Defy | মেনে চলা
+contribute | Donate, Add, Give | Withhold, Take, Subtract | অবদান রাখা
+convert | Change, Transform, Alter | Preserve, Keep, Maintain | রূপান্তরিত করা
+correlate | Link, Relate, Connect | Separate, Disconnect, Dissociate | সম্পর্কিত হওয়া
+critique | Review, Analysis, Evaluation | Praise, Ignorance, Neglect | সমালোচনা
+detect | Discover, Find, Identify | Overlook, Miss, Ignore | সনাক্ত করা
+develop | Improve, Evolve, Grow | Stagnate, Decline, Deteriorate | বিকাশ করা
+differentiate | Distinguish, Separate, Discriminate | Confuse, Mix, Equate | পার্থক্য করা
+dominate | Control, Rule, Govern | Submit, Obey, Yield | আধিপত্য করা
+emphasize | Highlight, Stress, Underline | Downplay, Ignore, Neglect | জোর দেওয়া
+enhance | Improve, Boost, Augment | Worsen, Reduce, Diminish | উন্নত করা
+enrich | Improve, Elevate, Enhance | Impoverish, Deplete, Degrade | সমৃদ্ধ করা
+exceed | Surpass, Overcome, Excel | Fall short, Lag, Fail | অতিক্রম করা
+exploit | Utilize, Harness, Use | Protect, Waste, Neglect | শোষণ করা/কাজে লাগানো
+extend | Lengthen, Increase, Stretch | Shorten, Reduce, Contract | বাড়ানো
+extract | Remove, Withdraw, Take | Insert, Add, Implant | উত্তোলন করা
+flexible | Adaptable, Adjustable, Pliable | Rigid, Stiff, Inflexible | নমনীয়
+formulate | Develop, Create, Prepare | Destroy, Neglect, Improvise | রচনা করা
+highlight | Emphasize, Spotlight, Stress | Hide, Downplay, Obscure | হাইলাইট করা
+influence | Affect, Sway, Shape | Ignore, Be unaffected, Neglect | প্রভাবিত করা
+initiate | Begin, Start, Commence | End, Finish, Terminate | আরম্ভ করা
+innovate | Invent, Create, Introduce | Imitate, Copy, Stagnate | উদ্ভাবন করা
+manipulate | Control, Handle, Manage | Leave alone, Respect, Be honest | নিয়ন্ত্রণ করা
+measure | Quantify, Assess, Evaluate | Guess, Ignore, Estimate | পরিমাপ করা
+motivate | Inspire, Encourage, Stimulate | Discourage, Demotivate, Deter | উদ্দীপ্ত করা
+operate | Control, Manage, Run | Stop, Halt, Shut down | পরিচালনা করা
+overcome | Conquer, Surpass, Defeat | Surrender, Yield, Succumb | অতিক্রম করা
+propose | Suggest, Recommend, Offer | Withdraw, Reject, Oppose | প্রস্তাব করা
+prove | Demonstrate, Show, Establish | Disprove, Refute, Contradict | প্রমাণ করা
+withstand | Endure, Resist, Overcome | Yield, Surrender, Succumb | প্রতিরোধ করা / টিকে থাকা
+withdraw | Remove, Take back, Extract | Deposit, Insert, Advance | প্রত্যাহার করা
+yield | Produce, Generate, Provide | Withhold, Resist, Fail | ফলাফল দেওয়া
+abandon | Desert, Leave, Forsake | Keep, Support, Cherish | ত্যাগ করা
+alleviate | Ease, Lessen, Relieve | Aggravate, Worsen, Intensify | হ্রাস করা
+collaborate | Work together, Cooperate, Join forces | Compete, Oppose, Work alone | সহযোগিতা করা
+contradict | Deny, Oppose, Dispute | Confirm, Agree, Support | বিপরীত বলা
+criticize | Disapprove, Censure, Condemn | Praise, Compliment, Applaud | সমালোচনা করা
+allow | Permit, Let, Authorize | Forbid, Prohibit, Ban | অনুমতি দেওয়া
+commence | Start, Begin, Initiate | End, Finish, Cease | শুরু করা
+curb | Restrain, Control, Limit | Encourage, Release, Free | নিয়ন্ত্রণ করা
+defer | Postpone, Delay, Put off | Advance, Expedite, Proceed | পিছিয়ে দেওয়া
+deteriorate | Worsen, Decline, Degrade | Improve, Recover, Flourish | অবনতি হওয়া
+disclose | Reveal, Expose, Divulge | Conceal, Hide, Withhold | প্রকাশ করা
+emulate | Imitate, Copy, Mimic | Differ, Originate, Innovate | অনুকরণ করা
+enlarge | Expand, Extend, Increase | Shrink, Reduce, Diminish | বড় করা
+escalate | Increase, Rise, Intensify | Decrease, Subside, De-escalate | বেড়ে যাওয়া
+exacerbate | Aggravate, Worsen, Intensify | Alleviate, Relieve, Improve | আরও খারাপ করা
+hinder | Obstruct, Impede, Hamper | Help, Assist, Facilitate | বাধা দেওয়া
+necessitate | Require, Demand, Call for | Waive, Spare, Make unnecessary | আবশ্যক করা
+provide | Supply, Give, Furnish | Withhold, Deprive, Take | সরবরাহ করা
+scrutinize | Examine, Inspect, Study | Ignore, Overlook, Glance at | খুঁটিয়ে দেখা
+supersede | Replace, Succeed, Supplant | Precede, Retain, Preserve | জায়গা নেওয়া
+thrive | Prosper, Flourish, Boom | Fail, Decline, Wither | উন্নতি করা
+arduous | Difficult, Strenuous, Demanding | Easy, Effortless, Simple | কষ্টসাধ্য
+authentic | Genuine, Real, Original | Fake, False, Counterfeit | খাঁটি / আসল
+react | Respond, Answer, Reply | Ignore, Initiate, Disregard | প্রতিক্রিয়া দেখানো
+refine | Improve, Enhance, Polish | Roughen, Spoil, Corrupt | পরিশুদ্ধ করা
+reform | Improve, Change, Revise | Maintain, Preserve, Worsen | সংস্কার
+reflect | Mirror, Represent, Show | Absorb, Ignore, Hide | প্রতিফলিত করা
+relate | Connect, Associate, Link | Separate, Disconnect, Dissociate | সম্পর্কিত করা
+relax | Unwind, Rest, Calm | Tense, Strain, Work | আরাম করা
+reveal | Expose, Disclose, Unveil | Hide, Conceal, Cover | প্রকাশ করা
+restore | Recover, Return, Revive | Destroy, Damage, Remove | পুনরুদ্ধার করা
+restructure | Reorganize, Rearrange, Reform | Maintain, Preserve, Leave unchanged | পুনর্গঠন করা
+retrieve | Recover, Reclaim, Regain | Lose, Abandon, Forfeit | উদ্ধার করা
+revise | Amend, Alter, Modify | Keep, Retain, Leave unchanged | সংশোধন করা
+schedule | Plan, Agenda, Timetable | Chaos, Disorder, Improvisation | সময়সূচী
+search | Seek, Look for, Explore | Find, Ignore, Neglect | অনুসন্ধান করা
+settle | Resolve, Solve, Decide | Disturb, Unsettle, Dispute | নিষ্পত্তি করা
+signify | Indicate, Mean, Represent | Hide, Conceal, Obscure | ইঙ্গিত করা
+simulate | Imitate, Mimic, Reproduce | Originate, Be genuine, Be real | অনুকরণ করা
+solve | Resolve, Fix, Settle | Complicate, Create problem, Worsen | সমাধান করা
+submit | Present, Offer, Deliver | Withhold, Resist, Refuse | জমা দেওয়া
+succeed | Achieve, Triumph, Prosper | Fail, Lose, Flop | সফল হওয়া
+summarize | Outline, Condense, Recap | Expand, Elaborate, Detail | সারসংক্ষেপ করা
+support | Assist, Aid, Back | Oppose, Undermine, Hinder | সমর্থন
+synthesize | Combine, Integrate, Merge | Analyze, Separate, Divide | সংশ্লেষণ করা
+undergo | Experience, Endure, Go through | Avoid, Escape, Evade | সম্পন্ন করা
+utilize | Use, Employ, Apply | Waste, Neglect, Ignore | ব্যবহার করা
+verify | Confirm, Validate, Check | Deny, Disprove, Doubt | যাচাই করা
+violate | Breach, Disregard, Infringe | Obey, Respect, Follow | লঙ্ঘন করা
+view | Perspective, Opinion, Outlook | Ignorance, Blindness, Neglect | দৃষ্টিভঙ্গি
+visualize | Imagine, Picture, Envision | Forget, Ignore, Overlook | কল্পনা করা
+anticipate | Expect, Foresee, Predict | Be surprised, Ignore, Disregard | প্রত্যাশা করা
+apply | Use, Employ, Implement | Withhold, Neglect, Misuse | আবেদন করা
+categorize | Classify, Group, Sort | Mix up, Jumble, Confuse | শ্রেণীবদ্ধ করা
+cooperate | Collaborate, Work together, Assist | Oppose, Compete, Obstruct | সহযোগিতা করা
+examine | Inspect, Analyze, Investigate | Ignore, Neglect, Overlook | পরীক্ষা করা
+isolate | Separate, Divide, Detach | Unite, Join, Combine | পৃথক করা
+recommend | Suggest, Advise, Propose | Discourage, Dissuade, Warn against | সুপারিশ করা
+reinforce | Strengthen, Support, Fortify | Weaken, Undermine, Erode | শক্তিশালী করা
+review | Examine, Evaluate, Inspect | Ignore, Neglect, Overlook | পর্যালোচনা করা
+stimulate | Encourage, Motivate, Inspire | Discourage, Suppress, Dampen | উদ্দীপিত করা
+tolerate | Endure, Bear, Withstand | Reject, Resent, Forbid | সহ্য করা
+validate | Confirm, Verify, Authenticate | Invalidate, Disprove, Reject | সঠিকতা যাচাই করা
+beneficial | Helpful, Advantageous, Useful | Harmful, Detrimental, Damaging | উপকারী
+compulsory | Obligatory, Mandatory, Required | Optional, Voluntary, Elective | বাধ্যতামূলক
+concise | Brief, Short, Succinct | Lengthy, Wordy, Verbose | সংক্ষিপ্ত
+copious | Abundant, Plentiful, Ample | Scarce, Meager, Sparse | প্রচুর
+credible | Trustworthy, Believable, Reliable | Unreliable, Doubtful, Unbelievable | বিশ্বাসযোগ্য
+delicate | Fragile, Dainty, Frail | Sturdy, Strong, Robust | ভঙ্গুর / নাজুক
+dubious | Doubtful, Questionable, Uncertain | Certain, Reliable, Trustworthy | সন্দেহজনক
+eager | Keen, Enthusiastic, Avid | Reluctant, Indifferent, Unwilling | আগ্রহী
+enormous | Vast, Huge, Immense | Tiny, Small, Minute | বিশাল
+exorbitant | Excessive, Extravagant, Overpriced | Reasonable, Cheap, Moderate | অত্যধিক
+explicit | Clear, Direct, Specific | Vague, Implicit, Ambiguous | স্পষ্ট
+fatal | Deadly, Lethal, Mortal | Harmless, Safe, Curable | প্রাণঘাতী
+feasible | Practical, Viable, Achievable | Impractical, Impossible, Unworkable | সম্ভব / বাস্তবসম্মত
+frugal | Economical, Thrifty, Sparing | Wasteful, Extravagant, Lavish | মিতব্যয়ী
+identical | Alike, Same, Matching | Different, Distinct, Dissimilar | হুবহু এক
+impartial | Neutral, Unbiased, Fair | Biased, Prejudiced, Partial | নিরপেক্ষ
+industrious | Hardworking, Diligent, Busy | Lazy, Idle, Indolent | পরিশ্রমী
+inevitable | Unavoidable, Certain, Inescapable | Avoidable, Preventable, Uncertain | অনিবার্য
+ingenious | Clever, Inventive, Resourceful | Dull, Unimaginative, Foolish | বুদ্ধিদীপ্ত
+irrelevant | Unrelated, Immaterial, Unconnected | Relevant, Pertinent, Applicable | অপ্রাসঙ্গিক
+lucrative | Profitable, Rewarding, Gainful | Unprofitable, Worthless, Unrewarding | লাভজনক
+methodical | Systematic, Orderly, Organized | Disorganized, Haphazard, Chaotic | সুশৃঙ্খল
+momentous | Important, Significant, Historic | Trivial, Unimportant, Minor | অত্যন্ত গুরুত্বপূর্ণ
+mundane | Dull, Routine, Ordinary | Exciting, Extraordinary, Interesting | একঘেয়ে
+numerous | Many, Several, Countless | Few, Scarce, Limited | অসংখ্য
+obsolete | Outdated, Old-fashioned, Extinct | Modern, Current, Up-to-date | সেকেলে
+pertinent | Relevant, Applicable, Related | Irrelevant, Unrelated, Inapplicable | প্রাসঙ্গিক
+plausible | Credible, Believable, Reasonable | Implausible, Unbelievable, Far-fetched | যুক্তিসংগত
+potent | Powerful, Strong, Effective | Weak, Feeble, Ineffective | শক্তিশালী / কার্যকর
+pragmatic | Practical, Realistic, Sensible | Idealistic, Impractical, Unrealistic | বাস্তববাদী
+predominant | Main, Chief, Dominant | Minor, Secondary, Subordinate | প্রধান / প্রবল
+rigorous | Thorough, Strict, Meticulous | Lenient, Careless, Lax | কঠোর / পুঙ্খানুপুঙ্খ
+rudimentary | Basic, Elementary, Primitive | Advanced, Sophisticated, Developed | প্রাথমিক / আদিম
+reluctant | Unwilling, Hesitant, Loath | Willing, Eager, Keen | অনিচ্ছুক
+skeptical | Doubtful, Dubious, Suspicious | Convinced, Trusting, Credulous | সন্দেহবাদী
+tedious | Tiresome, Boring, Monotonous | Interesting, Exciting, Engaging | ক্লান্তিকর
+tentative | Provisional, Uncertain, Hesitant | Definite, Final, Confident | সাময়িক / অনিশ্চিত
+trivial | Unimportant, Insignificant, Petty | Important, Significant, Crucial | তুচ্ছ
+ubiquitous | Omnipresent, Widespread, Universal | Rare, Scarce, Uncommon | সর্বব্যাপী
+uncommon | Unusual, Rare, Infrequent | Common, Usual, Frequent | অসাধারণ / বিরল
+vital | Crucial, Essential, Critical | Unimportant, Trivial, Nonessential | অত্যাবশ্যক
+wary | Careful, Cautious, Alert | Careless, Reckless, Heedless | সতর্ক
+widespread | Extensive, Common, Prevalent | Limited, Rare, Isolated | ব্যাপক
+adversity | Difficulty, Hardship, Misfortune | Prosperity, Good fortune, Comfort | প্রতিকূলতা
+alteration | Change, Modification, Adjustment | Preservation, Constancy, Stability | পরিবর্তন
+ambition | Aspiration, Goal, Drive | Apathy, Contentment, Laziness | উচ্চাকাঙ্ক্ষা
+amount | Quantity, Sum, Total | Nothing, Zero, Lack | পরিমাণ
+bias | Partiality, Prejudice, Favoritism | Fairness, Impartiality, Neutrality | পক্ষপাত
+calamity | Disaster, Catastrophe, Tragedy | Blessing, Boon, Benefit | মহাবিপদ
+chaos | Disorder, Confusion, Turmoil | Order, Calm, Organization | বিশৃঙ্খলা
+constraint | Limitation, Restriction, Restraint | Freedom, Liberty, Liberation | সীমাবদ্ধতা
+counsel | Advice, Guidance, Recommendation | Misguidance, Ignorance, Neglect | পরামর্শ
+courage | Bravery, Valor, Boldness | Cowardice, Fear, Timidity | সাহস
+fallacy | Misconception, Error, Myth | Truth, Fact, Reality | ভ্রান্ত ধারণা
+hazard | Danger, Risk, Threat | Safety, Security, Protection | বিপদ / ঝুঁকি
+negligence | Carelessness, Neglect, Inattention | Care, Diligence, Attention | অবহেলা
+paradigm | Model, Pattern, Example | Exception, Anomaly, Chaos | আদর্শ নমুনা
+paucity | Scarcity, Shortage, Lack | Abundance, Plenty, Surplus | অপ্রতুলতা
+pinnacle | Peak, Summit, Zenith | Bottom, Base, Nadir | চূড়া / শিখর
+portion | Part, Share, Section | Whole, Entirety, Totality | অংশ
+propensity | Tendency, Inclination, Leaning | Aversion, Disinclination, Reluctance | প্রবণতা
+surplus | Excess, Extra, Remainder | Shortage, Deficit, Lack | উদ্বৃত্ত
+veracity | Truth, Honesty, Accuracy | Falsehood, Dishonesty, Lie | সত্যতা
+victory | Triumph, Win, Success | Defeat, Loss, Failure | বিজয়
+zeal | Enthusiasm, Passion, Eagerness | Apathy, Indifference, Boredom | উদ্যম

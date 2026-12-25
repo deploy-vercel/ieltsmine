@@ -1,0 +1,290 @@
+Word | Synonym | Antonym | Meaning
+# 1. Research & Academic Vocabulary
+Investigate | Examine, Explore, Research, Study | | তদন্ত/অনুসন্ধান করা
+Examine | Inspect, Analyse | | পরীক্ষা করে দেখা
+Analyse | Evaluate, Assess | | বিশ্লেষণ করা
+Assess | Evaluate, Measure | | মূল্যায়ন করা
+Evaluate | Assess, Appraise | | মূল্য বিচার করা
+Conduct | Carry out, Perform | | পরিচালনা করা
+Experiment | Trial, Test | | পরীক্ষণ
+Hypothesis | Proposition, Theory | | অনুমানভিত্তিক ধারণা
+Evidence | Proof, Findings | | প্রমাণ
+Findings | Results, Outcomes | | গবেষণায় পাওয়া ফলাফল
+Demonstrate | Show, Illustrate | | প্রদর্শন/প্রমাণ করা
+Indicate | Suggest, Show | | নির্দেশ করা
+Reveal | Disclose, Uncover | | প্রকাশ করা
+Establish | Confirm, Determine | | প্রতিষ্ঠা/নিশ্চিত করা
+Determine | Establish, Identify | | নির্ধারণ করা
+Verify | Confirm, Validate | | যাচাই করা
+Interpret | Explain, Understand | | ব্যাখ্যা করা
+Observe | Monitor, Notice | | পর্যবেক্ষণ করা
+Investigative | Exploratory, Analytical | | অনুসন্ধানমূলক
+Significant | Important, Substantial | | গুরুত্বপূর্ণ/উল্লেখযোগ্য
+Relevant | Related, Applicable | | প্রাসঙ্গিক
+Accurate | Precise, Correct | | নির্ভুল
+Reliable | Dependable, Trustworthy | | নির্ভরযোগ্য
+Valid | Sound, Legitimate | | গ্রহণযোগ্য/যথার্থ
+Consistent | Steady, Uniform | | ধারাবাহিক/সামঞ্জস্যপূর্ণ
+Preliminary | Initial, Early | | প্রাথমিক
+Comprehensive | Extensive, Thorough | | ব্যাপক ও পূর্ণাঙ্গ
+Empirical | Evidence-based, Experimental | | পর্যবেক্ষণ বা পরীক্ষানির্ভর
+Theoretical | Conceptual, Abstract | | তাত্ত্বিক
+# 2. Cause, Effect & Change Vocabulary
+Cause | Lead to, Give rise to | | কারণ হওয়া
+Result in | Lead to, Produce | | ফলস্বরূপ ঘটানো
+Result from | Arise from, Stem from | | থেকে সৃষ্টি হওয়া
+Contribute to | Help cause, Promote | | অবদান রাখা/কারণ হওয়া
+Trigger | Initiate, Set off | | সূচনা ঘটানো
+Generate | Produce, Create | | সৃষ্টি/উৎপন্ন করা
+Produce | Generate, Yield | | উৎপাদন/সৃষ্টি করা
+Influence | Affect, Shape, Impact, Effect | | প্রভাবিত করা/প্রভাব
+Affect | Influence, Impact | | প্রভাব ফেলা
+Impact | Effect, Influence | | প্রভাব
+Transform | Convert, Change | | রূপান্তর করা
+Alter | Modify, Change | | পরিবর্তন করা
+Modify | Adjust, Alter | | পরিবর্তন/সংশোধন করা
+Adapt | Adjust, Accommodate | | মানিয়ে নেওয়া
+Evolve | Develop, Progress | | বিবর্তিত হওয়া
+Expand | Extend, Enlarge | | প্রসারিত হওয়া
+Decline | Decrease, Diminish | | হ্রাস পাওয়া
+Deteriorate | Worsen, Degrade | | অবনতি হওয়া
+Improve | Enhance, Better | | উন্নত করা
+Enhance | Improve, Strengthen | | বৃদ্ধি/উন্নত করা
+Accelerate | Speed up, Hasten | | দ্রুততর করা
+Hinder | Obstruct, Impede | | বাধা দেওয়া
+Prevent | Stop, Avoid | | প্রতিরোধ করা
+Facilitate | Enable, Assist | | সহজতর করা
+Sustain | Maintain, Preserve | | বজায় রাখা
+Disrupt | Interrupt, Disturb | | ব্যাহত করা
+Minimise | Reduce, Lessen | | কমিয়ে আনা
+Maximise | Optimise, Increase | | সর্বাধিক করা
+Offset | Counterbalance, Compensate | | ক্ষতিপূরণ/প্রভাব সামঞ্জস্য করা
+Exacerbate | Worsen, Aggravate | | আরও খারাপ করা
+# 3. Education & Learning Vocabulary
+Acquire | Obtain, Gain | | অর্জন/অধিগ্রহণ করা
+Comprehend | Understand, Grasp | | বুঝতে পারা
+Retain | Remember, Preserve | | ধরে রাখা/মনে রাখা
+Recall | Remember, Retrieve | | স্মরণ করা
+Memorise | Learn by heart | | মুখস্থ করা
+Perceive | Recognise, Understand, Interpret | | উপলব্ধি করা
+Cognitive | Mental, Intellectual | | জ্ঞানীয়/চিন্তাসংক্রান্ত
+Stimulate | Encourage, Activate | | উদ্দীপিত করা
+Motivate | Inspire, Encourage | | অনুপ্রাণিত করা
+Reinforce | Strengthen, Support | | আরও শক্তিশালী করা
+Develop | Improve, Evolve | | বিকাশ করা
+Implement | Apply, Execute | | বাস্তবায়ন/কার্যকর করা
+Curriculum | Syllabus, Programme | | শিক্ষাক্রম
+Pedagogy | Teaching method | | শিক্ষাদান পদ্ধতি
+Assessment | Evaluation, Appraisal | | মূল্যায়ন
+Proficiency | Competence, Expertise | | দক্ষতা
+Competence | Ability, Capability | | সক্ষমতা/দক্ষতা
+Literacy | Reading and writing ability | | সাক্ষরতা
+Critical thinking | Analytical reasoning | | সমালোচনামূলক চিন্তা
+Independent learning | Self-directed learning | | স্বনির্ভর শিক্ষা
+Collaborative | Cooperative, Joint | | সহযোগিতামূলক
+Conventional | Traditional, Established | | প্রচলিত
+Innovative | Original, Novel, Creative | | উদ্ভাবনী
+Effective | Successful, Efficient | Ineffective, Unsuccessful | কার্যকর
+Ineffective | Unsuccessful, Unproductive | Effective | অকার্যকর
+# 4. Environment & Geography Vocabulary
+Ecosystem | | | বাস্তুতন্ত্র
+Biodiversity | | | জীববৈচিত্র্য
+Habitat | | | প্রাকৃতিক আবাসস্থল
+Deforestation | | | বন উজাড়
+Conservation | | | সংরক্ষণ
+Preservation | | | অক্ষুণ্ন রাখা
+Depletion | | | নিঃশেষ/হ্রাস
+Emission | | | নির্গমন
+Contamination | | | দূষিতকরণ
+Pollution | | | দূষণ
+Renewable | | | নবায়নযোগ্য
+Sustainable | Viable, Maintainable | | টেকসই
+Extinction | | | বিলুপ্তি
+Endangered | | | বিপন্ন
+Vulnerable | | | ঝুঁকিপূর্ণ
+Preserve | Protect, Maintain | | সংরক্ষণ করা
+Conserve | Protect, Save | | রক্ষা/সাশ্রয় করা
+Threaten | Endanger, Jeopardise | | হুমকি দেওয়া
+Destroy | Damage, Demolish | | ধ্বংস করা
+Restore | Repair, Rehabilitate | | পুনরুদ্ধার করা
+Scarce | Limited, Insufficient | Abundant | দুষ্প্রাপ্য
+Abundant | Plentiful, Ample | Scarce | প্রচুর
+Severe | Serious, Extreme | | গুরুতর/তীব্র
+Gradual | Slow, Progressive | | ধীরে ধীরে/ক্রমিক
+Widespread | Extensive, Prevalent | | ব্যাপক/বহুল বিস্তৃত
+Fragile | Delicate, Vulnerable | | ভঙ্গুর/নাজুক
+Resilient | Able to recover, Adaptable | | স্থিতিস্থাপক/দ্রুত সামলে ওঠে এমন
+Sustainable development | Long-term development | | টেকসই উন্নয়ন
+Natural resources | Environmental resources | | প্রাকৃতিক সম্পদ
+Climate variability | Changes in climate conditions | | জলবায়ুর পরিবর্তনশীলতা
+# 5. History, Society & Culture Vocabulary
+Ancient | Old, Historic | Modern | প্রাচীন
+Contemporary | Modern, Current | Ancient | সমসাময়িক
+Heritage | Legacy, Inheritance | | ঐতিহ্য
+Archaeological | Related to ancient remains | | প্রত্নতাত্ত্বিক
+Civilisation | Society, Culture | | সভ্যতা
+Indigenous | Native, Original | | আদিবাসী/স্থানীয়
+Migration | Movement, Relocation | | অভিবাসন
+Settlement | Community, Colony | | বসতি
+Population | Inhabitants, Residents | | জনসংখ্যা
+Demographic | Population-related | | জনসংখ্যাসংক্রান্ত
+Custom | Tradition, Practice | | প্রথা
+Ritual | Ceremony, Custom | | আচার-অনুষ্ঠান
+Tradition | Custom, Convention | | ঐতিহ্য/প্রথা
+Institution | Organisation, Establishment | | প্রতিষ্ঠান
+Social structure | Social organisation | | সামাজিক কাঠামো
+Hierarchy | Ranking, Order | | স্তরভিত্তিক ব্যবস্থা
+Inequality | Disparity, Imbalance | | বৈষম্য
+Prevalent | Widespread, Common | | ব্যাপকভাবে প্রচলিত
+Emerge | Appear, Arise | | আবির্ভূত হওয়া
+Abandon | Leave, Give up | | পরিত্যাগ করা
+Inherit | Receive, Acquire | | উত্তরাধিকারসূত্রে পাওয়া
+Attribute | Characteristic, Ascribe | | বৈশিষ্ট্য/কারণ হিসেবে ধরা
+# 6. Psychology & Human Behaviour Vocabulary
+Behaviour | Conduct, Actions | | আচরণ
+Perception | Awareness, Interpretation | | উপলব্ধি
+Conscious | Aware, Alert | Unconscious | সচেতন
+Subconscious | Unconscious | Conscious | অবচেতন
+Emotion | Feeling, Sentiment | | আবেগ
+Motivation | Drive, Incentive | | প্রেরণা
+Stimulus | Trigger, Prompt | | উদ্দীপক
+Response | Reaction, Answer | | প্রতিক্রিয়া
+Tendency | Inclination, Propensity | | প্রবণতা
+Attitude | Outlook, Mindset | | মনোভাব
+Bias | Prejudice, Partiality | | পক্ষপাত
+Assumption | Presumption, Belief | | অনুমান
+Rational | Logical, Reasonable | Irrational | যুক্তিসংগত
+Irrational | Illogical, Unreasonable | Rational | অযৌক্তিক
+Intuitive | Instinctive | | সহজাত উপলব্ধিনির্ভর
+Impulsive | Spontaneous, Rash | | হঠকারী
+Habitual | Customary, Regular | | অভ্যাসগত
+Reinforcement | Encouragement, Strengthening | | শক্তিবৃদ্ধি/উৎসাহ
+Conditioning | Behavioural training | | শর্তাধীন আচরণ গঠন
+Susceptible | Vulnerable, Prone | | সহজে প্রভাবিত হতে পারে এমন
+Consciousness | Awareness | | চেতনা
+Distort | Misrepresent, Alter | | বিকৃত করা
+Regulate | Control, Manage | | নিয়ন্ত্রণ করা
+Inhibit | Suppress, Restrain | | দমন/বাধা দেওয়া
+# 7. Technology & Innovation Vocabulary
+Innovation | Invention, Novelty | | উদ্ভাবন
+Advancement | Progress, Development | | অগ্রগতি
+Automation | Mechanisation | | স্বয়ংক্রিয়করণ
+Artificial | Synthetic, Man-made | Natural | কৃত্রিম
+Sophisticated | Advanced, Complex | | অত্যাধুনিক/জটিল
+Device | Instrument, Gadget | | যন্ত্র
+Mechanism | Process, System | | কার্যপ্রণালি
+Technique | Method, Procedure | | কৌশল/পদ্ধতি
+Efficient | Productive, Effective | | দক্ষ ও কার্যকর
+Feasible | Practical, Viable | | বাস্তবসম্মত
+Replace | Substitute, Supersede | | প্রতিস্থাপন করা
+Integrate | Combine, Incorporate | | একীভূত করা
+Rely on | Depend on | | নির্ভর করা
+Adopt | Embrace, Implement | | গ্রহণ করা
+Utilise | Use, Employ | | ব্যবহার করা
+Data | Information, Records | | উপাত্ত
+Digitalisation | Digital transformation | | ডিজিটাল রূপান্তর
+Constraint | Limitation, Restriction | | সীমাবদ্ধতা
+Capability | Ability, Capacity | | সক্ষমতা
+Complicated | Complex, Intricate | Simple | জটিল
+Breakthrough | Major discovery | | যুগান্তকারী অগ্রগতি
+Obsolete | Outdated, Antiquated | | অচল/সেকেলে
+Emerging | Developing, Growing | | উদীয়মান
+# 8. Business, Economics & Workplace Vocabulary
+Productivity | Output, Efficiency | | উৎপাদনশীলতা
+Revenue | Income, Earnings | Expenditure | আয়
+Expenditure | Spending, Outlay | Revenue | ব্যয়
+Investment | Funding, Capital allocation | | বিনিয়োগ
+Consumption | Use, Spending | | ভোগ/ব্যবহার
+Demand | Requirement, Need | Supply | চাহিদা
+Supply | Provision, Availability | Demand | সরবরাহ
+Incentive | Motivation, Reward | | প্রণোদনা
+Enterprise | Business, Company, Venture | | ব্যবসায়িক প্রতিষ্ঠান/উদ্যোগ
+Competition | Rivalry, Contest | | প্রতিযোগিতা
+Profitability | Financial viability | | লাভজনকতা
+Allocate | Assign, Distribute | | বরাদ্দ করা
+Distribute | Allocate, Deliver | | বিতরণ করা
+Negotiate | Bargain, Discuss | | আলোচনা করে সমঝোতা করা
+Workforce | Employees, Staff | | কর্মীবাহিনী
+Recruitment | Hiring, Appointment | | নিয়োগ
+Efficiency | Effectiveness, Productivity | | দক্ষতা
+Fluctuate | Vary, Change | | ওঠানামা করা
+Stable | Steady, Constant | Unstable | স্থিতিশীল
+Monetary | Financial, Pecuniary | | অর্থসংক্রান্ত
+Economic growth | Expansion of the economy | | অর্থনৈতিক প্রবৃদ্ধি
+# 9. Problem, Solution & Argument Vocabulary
+Issue | Matter, Problem | | বিষয়/সমস্যা
+Challenge | Difficulty, Obstacle | | চ্যালেঞ্জ
+Obstacle | Barrier, Hindrance | | বাধা
+Dilemma | Predicament | | উভয়সংকট
+Concern | Worry, Issue | | উদ্বেগ/বিষয়
+Controversial | Disputed, Contentious | | বিতর্কিত
+Debate | Discussion, Argument | | বিতর্ক
+Claim | Assert, State | | দাবি করা
+Argue | Contend, Maintain | | যুক্তি দেওয়া
+Suggest | Indicate, Propose | | ইঙ্গিত/প্রস্তাব করা
+Propose | Recommend, Suggest | | প্রস্তাব করা
+Justify | Validate, Defend | | যৌক্তিকতা প্রমাণ করা
+Refute | Disprove, Contradict | Prove | খণ্ডন করা
+Oppose | Resist, Object to | Support | বিরোধিতা করা
+Support | Back, Endorse | Oppose | সমর্থন করা
+Resolve | Settle, Solve | | সমাধান করা
+Address | Tackle, Deal with | | মোকাবিলা করা
+Overcome | Conquer, Surmount | | অতিক্রম/জয় করা
+Mitigate | Alleviate, Reduce | Aggravate | প্রশমিত/কমানো
+Eliminate | Remove, Eradicate | | নির্মূল করা
+Alternative | Option, Substitute | | বিকল্প
+Consequence | Outcome, Result | | পরিণতি
+Implication | Consequence, Ramification | | তাৎপর্য/সম্ভাব্য ফল
+Limitation | Constraint, Restriction | | সীমাবদ্ধতা
+Advantage | Benefit, Merit | Disadvantage | সুবিধা
+Disadvantage | Drawback, Shortcoming | Advantage | অসুবিধা
+Justification | Rationale, Explanation | | যৌক্তিক কারণ
+# 10. Quantifiers & Degree Vocabulary
+Predominantly | Mainly, Mostly | | প্রধানত
+Primarily | Chiefly, Mainly | | মূলত
+Exclusively | Solely, Only | | একচেটিয়াভাবে
+Particularly | Especially, Specifically | | বিশেষভাবে
+Relatively | Comparatively | | তুলনামূলকভাবে
+Approximately | Roughly, About | | আনুমানিক
+Substantially | Considerably, Significantly | | উল্লেখযোগ্যভাবে
+Marginally | Slightly, Minimally | | সামান্য পরিমাণে
+Virtually | Almost, Nearly | | প্রায়/কার্যত
+Entirely | Completely, Wholly | Partially | সম্পূর্ণভাবে
+Partially | Incompletely, Partly | Entirely | আংশিকভাবে
+Predominant | Main, Prevailing | | প্রধান/প্রভাবশালী
+Occasional | Infrequent, Sporadic | Frequent | মাঝে মাঝে ঘটে এমন
+Frequent | Common, Regular | Rare | ঘনঘন
+Rare | Uncommon, Scarce | Frequent | বিরল
+Universal | Widespread, General | | সর্বজনীন
+Specific | Particular, Precise | | নির্দিষ্ট
+Diverse | Varied, Different | | বৈচিত্র্যময়
+Comparable | Similar, Equivalent | | তুলনাযোগ্য
+Identical | Exactly the same | Different | অভিন্ন
+Negligible | Insignificant, Minimal | | নগণ্য
+Predicted | Forecast, Anticipated | | পূর্বানুমান করা
+Apparent | Evident, Obvious | | আপাতদৃষ্টিতে স্পষ্ট
+Potential | Possible, Prospective | | সম্ভাব্য
+Predicted outcome | Expected result | | পূর্বানুমিত ফলাফল
+# 11. Academic Verbs for IELTS Reading Passage 2
+Attribute A to B | Attribute the decline to climate change | | A-এর কারণ B-কে বলা
+Account for | Account for the difference | | ব্যাখ্যা করা/অংশ গঠন করা
+Stem from | Stem from social changes | | থেকে উদ্ভূত হওয়া
+Derive from | Derived from natural sources | | থেকে পাওয়া/উৎপন্ন হওয়া
+Distinguish | Distinguish between two methods | | পার্থক্য নির্ণয় করা
+Differentiate | Differentiate the categories | | পৃথক করা
+Correlate with | Correlate with performance | | পারস্পরিক সম্পর্ক থাকা
+Correspond to | Correspond to the findings | | সঙ্গে সামঞ্জস্যপূর্ণ হওয়া
+Undergo | Undergo significant changes | | কোনো পরিবর্তন/অভিজ্ঞতার মধ্য দিয়ে যাওয়া
+Comprise | Comprise several elements | | নিয়ে গঠিত হওয়া (comprise)
+Consist of | Consist of three stages | | নিয়ে গঠিত হওয়া (consist of)
+Constitute | Constitute a major factor | | গঠন করা
+Entail | Entail considerable effort | | আবশ্যক করে তোলা/জড়িত থাকা
+Undermine | Undermine public confidence | Reinforce | দুর্বল করে দেওয়া
+Contradict | Contradict earlier evidence | | বিরোধিতা করা/বিপরীত হওয়া
+Acknowledge | Acknowledge the limitations | | স্বীকার করা
+Emphasise | Emphasise the importance | | গুরুত্ব আরোপ করা
+Illustrate | Illustrate the concept | | উদাহরণ দিয়ে বোঝানো
+Substantiate | Substantiate the claim | | প্রমাণ দিয়ে সমর্থন করা
+Infer | Infer the author's opinion | | যুক্তি থেকে সিদ্ধান্তে আসা
+Conclude | Conclude from the evidence | | উপসংহারে আসা
+Predict | Predict future trends | | পূর্বাভাস দেওয়া

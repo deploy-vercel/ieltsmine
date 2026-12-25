@@ -1,0 +1,161 @@
+Word | Synonym | Antonym | Meaning
+Accelerate | | Decelerate, Slow down, Delay | দ্রুততর করা
+Account for | | | ব্যাখ্যা করা
+Address | | Ignore, Neglect, Avoid | মোকাবিলা করা
+Adopt | | Reject, Abandon, Discard | গ্রহণ করা
+Advancement | | Regression, Decline, Setback | অগ্রগতি
+Analyse | | Overlook, Ignore, Synthesise | বিশ্লেষণ করা
+Approximately | | Exactly, Precisely | আনুমানিক
+Archaeological | | Modern, Contemporary | প্রত্নতাত্ত্বিক
+Argue | | Agree, Concede | যুক্তি দেওয়া
+Assessment | | Neglect, Disregard | মূল্যায়ন
+Assumption | | Fact, Certainty, Proof | অনুমান
+Behaviour | | | আচরণ
+Biodiversity | Biological diversity, Species variety | Uniformity, Monoculture | জীববৈচিত্র্য
+Capability | | Incapacity, Inability, Incompetence | সক্ষমতা
+Cause | | Prevent, Result from | কারণ হওয়া
+Civilisation | | Barbarism, Primitiveness | সভ্যতা
+Claim | | Deny, Disclaim, Renounce | দাবি করা
+Climate variability | | Climate stability | জলবায়ুর পরিবর্তনশীলতা
+Cognitive | | Physical, Emotional | জ্ঞানীয়
+Collaborative | | Competitive, Individual, Independent | সহযোগিতামূলক
+Comparable | | Different, Incomparable, Dissimilar | তুলনাযোগ্য
+Competence | | Incompetence, Inability | সক্ষমতা/দক্ষতা
+Competition | | Cooperation, Collaboration | প্রতিযোগিতা
+Comprehensive | | Partial, Limited, Narrow | ব্যাপক ও পূর্ণাঙ্গ
+Concern | | Indifference, Apathy, Calm | উদ্বেগ/বিষয়
+Conserve | | Waste, Squander, Exhaust | রক্ষা/সাশ্রয় করা
+Consumption | | Production, Conservation | ভোগ/ব্যবহার
+Controversial | | Uncontroversial, Accepted, Agreed | বিতর্কিত
+Conventional | | Unconventional, Innovative, Radical | প্রচলিত
+Curriculum | | | শিক্ষাক্রম
+Custom | | Novelty, Innovation | প্রথা
+Demographic | | | জনসংখ্যাসংক্রান্ত
+Destroy | | Build, Create, Construct, Preserve | ধ্বংস করা
+Determine | | Guess, Hesitate | নির্ধারণ করা
+Device | | | যন্ত্র
+Digitalisation | | Analogue process | ডিজিটাল রূপান্তর
+Dilemma | | Solution, Certainty | উভয়সংকট
+Disrupt | | Maintain, Continue, Organise | ব্যাহত করা
+Distinguish | | Confuse, Mix up | পার্থক্য নির্ণয় করা
+Distort | | Clarify, Straighten, Represent accurately | বিকৃত করা
+Diverse | | Uniform, Homogeneous, Similar | বৈচিত্র্যময়
+Economic growth | | Economic decline, Recession | অর্থনৈতিক প্রবৃদ্ধি
+Ecosystem | Ecological community, Natural system | | বাস্তুতন্ত্র
+Efficient | | Inefficient, Wasteful, Ineffective | দক্ষ ও কার্যকর
+Eliminate | | Retain, Include, Introduce | নির্মূল করা
+Emerging | | Declining, Established, Obsolete | উদীয়মান
+Emission | Discharge, Release | Absorption | নির্গমন
+Emotion | | Reason, Logic | আবেগ
+Emphasise | | Downplay, Minimise, Understate | গুরুত্ব আরোপ করা
+Empirical | | Theoretical, Hypothetical | পর্যবেক্ষণ বা পরীক্ষানির্ভর
+Entail | | Exclude, Preclude | আবশ্যক করে তোলা
+Enterprise | | Inactivity | ব্যবসায়িক প্রতিষ্ঠান/উদ্যোগ
+Exclusively | | Partly, Inclusively | একচেটিয়াভাবে
+Experiment | | | পরীক্ষণ
+Findings | | | গবেষণায় পাওয়া ফলাফল
+Fluctuate | | Stabilise, Remain constant | ওঠানামা করা
+Fragile | | Sturdy, Robust, Durable | ভঙ্গুর/নাজুক
+Gradual | | Sudden, Abrupt, Rapid | ধীরে ধীরে/ক্রমিক
+Habitat | Natural environment, Living place | | প্রাকৃতিক আবাসস্থল
+Habitual | | Occasional, Unusual, Rare | অভ্যাসগত
+Heritage | | | ঐতিহ্য
+Hierarchy | | Equality, Flat structure | স্তরভিত্তিক ব্যবস্থা
+Implication | | | তাৎপর্য/সম্ভাব্য ফল
+Improve | | Worsen, Deteriorate, Damage | উন্নত করা
+Impulsive | | Cautious, Deliberate, Thoughtful | হঠকারী
+Incentive | | Disincentive, Deterrent | প্রণোদনা
+Independent learning | | Supervised learning, Dependent learning | স্বনির্ভর শিক্ষা
+Inequality | | Equality, Parity, Fairness | বৈষম্য
+Infer | | Overlook, Ignore | যুক্তি থেকে সিদ্ধান্তে আসা
+Inherit | | Bequeath, Earn | উত্তরাধিকারসূত্রে পাওয়া
+Inhibit | | Encourage, Promote, Allow | দমন/বাধা দেওয়া
+Innovative | | Conventional, Traditional, Unoriginal | উদ্ভাবনী
+Institution | | | প্রতিষ্ঠান
+Intuitive | | Analytical, Reasoned | সহজাত উপলব্ধিনির্ভর
+Investigative | | Careless, Superficial | অনুসন্ধানমূলক
+Investment | | Divestment, Withdrawal | বিনিয়োগ
+Justification | | Condemnation, Accusation | যৌক্তিক কারণ
+Limitation | | Freedom, Strength, Advantage | সীমাবদ্ধতা
+Literacy | | Illiteracy | সাক্ষরতা
+Marginally | | Significantly, Substantially | সামান্য পরিমাণে
+Maximise | | Minimise, Reduce | সর্বাধিক করা
+Memorise | | Forget | মুখস্থ করা
+Migration | | Settlement, Stability | অভিবাসন
+Minimise | | Maximise, Increase, Enlarge | কমিয়ে আনা
+Monetary | | Non-financial | অর্থসংক্রান্ত
+Natural resources | | | প্রাকৃতিক সম্পদ
+Negligible | | Significant, Considerable, Substantial | নগণ্য
+Negotiate | | Refuse, Dictate | আলোচনা করে সমঝোতা করা
+Observe | | Ignore, Overlook, Disregard | পর্যবেক্ষণ করা
+Obstacle | | Aid, Help, Advantage | বাধা
+Offset | | Aggravate, Worsen | ক্ষতিপূরণ/প্রভাব সামঞ্জস্য করা
+Particularly | | Generally, Slightly | বিশেষভাবে
+Pedagogy | | | শিক্ষাদান পদ্ধতি
+Perception | | Misperception, Ignorance | উপলব্ধি
+Pollution | Contamination, Impurity | Purity, Cleanliness | দূষণ
+Population | | | জনসংখ্যা
+Predicted | | Unforeseen, Unexpected | পূর্বানুমান করা
+Predicted outcome | | Unexpected result | পূর্বানুমিত ফলাফল
+Predominantly | | Rarely, Slightly | প্রধানত
+Preliminary | | Final, Concluding, Subsequent | প্রাথমিক
+Preservation | Protection, Conservation | Destruction, Neglect | অক্ষুণ্ন রাখা
+Preserve | | Destroy, Damage, Neglect | সংরক্ষণ করা
+Prevalent | | Rare, Uncommon, Scarce | ব্যাপকভাবে প্রচলিত
+Prevent | | Allow, Permit, Enable | প্রতিরোধ করা
+Primarily | | Secondarily, Marginally | মূলত
+Produce | | Consume, Destroy | উৎপাদন/সৃষ্টি করা
+Productivity | | Unproductiveness, Inefficiency | উৎপাদনশীলতা
+Proficiency | | Incompetence, Inability | দক্ষতা
+Profitability | | Unprofitability, Loss | লাভজনকতা
+Recall | | Forget | স্মরণ করা
+Recruitment | | Dismissal, Redundancy | নিয়োগ
+Reinforcement | | Weakening, Undermining | শক্তিবৃদ্ধি/উৎসাহ
+Relatively | | Absolutely | তুলনামূলকভাবে
+Reliable | | Unreliable, Untrustworthy | নির্ভরযোগ্য
+Rely on | | Distrust, Doubt | নির্ভর করা
+Replace | | Retain, Keep | প্রতিস্থাপন করা
+Resilient | | Fragile, Vulnerable, Weak | স্থিতিস্থাপক/দ্রুত সামলে ওঠে এমন
+Response | | Stimulus, Query | প্রতিক্রিয়া
+Result from | | Cause, Produce | থেকে সৃষ্টি হওয়া
+Result in | | Prevent, Stem from | ফলস্বরূপ ঘটানো
+Ritual | | Spontaneity | আচার-অনুষ্ঠান
+Settlement | | Nomadism, Wilderness | বসতি
+Severe | | Mild, Gentle, Lenient | গুরুতর/তীব্র
+Social structure | | | সামাজিক কাঠামো
+Sophisticated | | Simple, Basic, Naive | অত্যাধুনিক/জটিল
+Stem from | | Cause, Result in | থেকে উদ্ভূত হওয়া
+Substantially | | Slightly, Marginally | উল্লেখযোগ্যভাবে
+Substantiate | | Disprove, Refute | প্রমাণ দিয়ে সমর্থন করা
+Suggest | | Conceal, Insist | ইঙ্গিত/প্রস্তাব করা
+Susceptible | | Immune, Resistant | সহজে প্রভাবিত হতে পারে এমন
+Sustainable | | Unsustainable, Wasteful | টেকসই
+Tendency | | Aversion, Disinclination | প্রবণতা
+Theoretical | | Practical, Applied, Empirical | তাত্ত্বিক
+Threaten | | Protect, Safeguard, Reassure | হুমকি দেওয়া
+Transform | | Preserve, Maintain | রূপান্তর করা
+Trigger | | Prevent, Inhibit | সূচনা ঘটানো
+Universal | | Particular, Limited, Local | সর্বজনীন
+Utilise | | Waste, Neglect | ব্যবহার করা
+Virtually | | Actually, Completely | প্রায়/কার্যত
+Vulnerable | Susceptible, Exposed, Defenceless | Resilient, Secure, Protected | ঝুঁকিপূর্ণ
+Workforce | | Management, Employers | কর্মীবাহিনী
+Depletion | Exhaustion, Reduction | Replenishment | নিঃশেষ/হ্রাস
+Conservation | Preservation, Protection | Destruction, Waste | সংরক্ষণ
+Contamination | Pollution, Impurity | Purification | দূষিতকরণ
+Deforestation | Forest clearance, Tree removal | Afforestation, Reforestation | বন উজাড়
+Endangered | Threatened, At risk | Safe, Thriving | বিপন্ন
+Extinction | Disappearance, Eradication | Survival | বিলুপ্তি
+Renewable | Replenishable, Naturally renewed | Non-renewable, Finite | নবায়নযোগ্য
+Comprise | | Exclude, Omit | নিয়ে গঠিত হওয়া (comprise)
+Consist of | | Exclude | নিয়ে গঠিত হওয়া (consist of)
+Contribute to | | Detract from, Hinder | অবদান রাখা/কারণ হওয়া
+Correlate with | | Differ from | পারস্পরিক সম্পর্ক থাকা
+Correspond to | | Differ from, Contradict | সঙ্গে সামঞ্জস্যপূর্ণ হওয়া
+Derive from | | Originate | থেকে পাওয়া/উৎপন্ন হওয়া
+Attribute A to B | | | A-এর কারণ B-কে বলা
+Critical thinking | | Uncritical acceptance | সমালোচনামূলক চিন্তা
+Digitalisation | | Analogue process | ডিজিটাল রূপান্তর
+Consciousness | | Unconsciousness, Unawareness | চেতনা
+Conditioning | | Deconditioning | শর্তাধীন আচরণ গঠন
+Memorise | | Forget | মুখস্থ করা
