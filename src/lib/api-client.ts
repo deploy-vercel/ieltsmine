@@ -4,9 +4,22 @@ import type {
   TestResult,
   TestSessionPublic,
 } from "@/types/test";
-import type { VocabularyEntry, VocabularyPage } from "@/types/vocabulary";
+import type { VocabularyEntry, VocabularyPage, VocabularySentencesResult } from "@/types/vocabulary";
 import type { AddWordLabResult, WordLabEntry } from "@/types/word-lab";
 import type { GeneratedTranslation, SavedTranslation } from "@/types/translation";
+import type {
+  ConnectorAnswerResult,
+  ConnectorEntry,
+  ConnectorQuestion,
+  ConnectorSentenceResult,
+} from "@/types/connector";
+import type {
+  ExpressionAnswerResult,
+  ExpressionEntry,
+  ExpressionKind,
+  ExpressionQuestion,
+  ExpressionSentenceResult,
+} from "@/types/expression";
 import type {
   SavedWriting,
   TranslationExercise,
@@ -73,12 +86,41 @@ export function fetchVocabulary(params: VocabularyParams, signal?: AbortSignal):
 export const addWord = (word: string) =>
   request<{ entry: VocabularyEntry; created: boolean }>("/api/vocabulary", json({ word }));
 
+/** Saved sentences come from the database; the AI is only used the first time a word is opened. */
+export const fetchVocabularySentences = (id: number) =>
+  request<VocabularySentencesResult>(`/api/vocabulary/${id}/sentences`, { method: "POST" });
+
 export const fetchWordLab = (q?: string) =>
   request<{ items: WordLabEntry[] }>(`/api/word-lab${q ? `?q=${encodeURIComponent(q)}` : ""}`);
 
 export const addWordLab = (word: string) => request<AddWordLabResult>("/api/word-lab", json({ word }));
 
 export const deleteWordLab = (id: number) => request<{ deleted: boolean }>(`/api/word-lab/${id}`, { method: "DELETE" });
+
+export const fetchExpressions = (kind?: ExpressionKind) =>
+  request<{ items: ExpressionEntry[] }>(`/api/expressions${kind ? `?kind=${kind}` : ""}`);
+
+export const fetchExpressionQuiz = (kind: ExpressionKind | undefined, count: number) =>
+  request<{ questions: ExpressionQuestion[] }>(`/api/expressions/quiz?count=${count}${kind ? `&kind=${kind}` : ""}`);
+
+export const answerExpression = (id: number, selected: string) =>
+  request<ExpressionAnswerResult>("/api/expressions/answer", json({ id, selected }));
+
+export const checkExpressionSentence = (id: number, sentence: string) =>
+  request<ExpressionSentenceResult>("/api/expressions/sentence", json({ id, sentence }));
+
+export const fetchConnectors = () => request<{ items: ConnectorEntry[] }>("/api/connectors");
+
+export const fetchConnectorQuiz = (category: string | undefined, count: number) =>
+  request<{ questions: ConnectorQuestion[] }>(
+    `/api/connectors/quiz?count=${count}${category ? `&category=${encodeURIComponent(category)}` : ""}`,
+  );
+
+export const answerConnector = (id: number, selected: string) =>
+  request<ConnectorAnswerResult>("/api/connectors/answer", json({ id, selected }));
+
+export const checkConnectorSentence = (id: number, sentence: string) =>
+  request<ConnectorSentenceResult>("/api/connectors/sentence", json({ id, sentence }));
 
 export const checkWriting = (text: string) =>
   request<{ original: string; analysis: WritingAnalysis }>("/api/writing/check", json({ text }));

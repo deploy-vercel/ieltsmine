@@ -97,6 +97,11 @@ export async function getAllVocabulary(): Promise<VocabularyEntry[]> {
   return rows.map(toEntry);
 }
 
+export async function findById(id: number): Promise<VocabularyEntry | null> {
+  const rows = await query<VocabularyRow>(`SELECT ${COLUMNS} FROM vocabulary WHERE id = $1 LIMIT 1`, [id]);
+  return rows[0] ? toEntry(rows[0]) : null;
+}
+
 export async function findByWord(word: string): Promise<VocabularyEntry | null> {
   const rows = await query<VocabularyRow>(`SELECT ${COLUMNS} FROM vocabulary WHERE lower(word) = lower($1) LIMIT 1`, [word]);
   return rows[0] ? toEntry(rows[0]) : null;

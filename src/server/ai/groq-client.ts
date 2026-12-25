@@ -39,6 +39,15 @@ export async function groqChatJson(options: ChatJsonOptions): Promise<unknown> {
     });
     if (!response.ok) {
       console.error(`[groq] HTTP ${response.status}`);
+      if (response.status === 401 || response.status === 403) {
+        throw new ApiError(
+          503,
+          "The Groq API key is invalid or expired. Create a new key at console.groq.com, put it in GROQ_API_KEY in .env.local, then restart the server.",
+        );
+      }
+      if (response.status === 429) {
+        throw new ApiError(429, "The AI service is busy (rate limit reached). Please wait a minute and try again.");
+      }
       throw new ApiError(502, "The AI service is unavailable right now. Please try again in a moment.");
     }
     const data = (await response.json()) as { choices?: Array<{ message?: { content?: string } }> };

@@ -231,6 +231,50 @@ export type SaveSpeakingInput = z.infer<typeof saveSpeakingSchema>;
 
 export const numericIdSchema = z.coerce.number().int().min(1, "Invalid id.");
 
+export const EXPRESSION_KINDS = ["expression", "idiom"] as const;
+
+export const expressionsQuerySchema = z.object({
+  kind: z.enum(EXPRESSION_KINDS).optional(),
+});
+
+export const expressionQuizSchema = z.object({
+  kind: z.enum(EXPRESSION_KINDS).optional(),
+  count: z.coerce.number().int().min(1).max(50).default(10),
+});
+
+export const expressionAnswerSchema = z.object({
+  id: z.number().int().min(1),
+  selected: z.string().trim().min(1, "Choose an answer first.").max(300),
+});
+
+export const expressionSentenceSchema = z.object({
+  id: z.number().int().min(1),
+  sentence: z
+    .string()
+    .trim()
+    .min(5, "Write a full sentence first.")
+    .max(400, "Please keep your sentence under 400 characters so the feedback stays focused."),
+});
+
+export const connectorQuizSchema = z.object({
+  category: z.string().trim().min(1).max(100).optional(),
+  count: z.coerce.number().int().min(1).max(50).default(10),
+});
+
+export const connectorAnswerSchema = z.object({
+  id: z.number().int().min(1),
+  selected: z.string().trim().min(1, "Choose an answer first.").max(300),
+});
+
+export const connectorSentenceSchema = z.object({
+  id: z.number().int().min(1),
+  sentence: z
+    .string()
+    .trim()
+    .min(5, "Write a full sentence first.")
+    .max(400, "Please keep your sentence under 400 characters so the feedback stays focused."),
+});
+
 export const createTestSchema = z.object({
   questionCount: z.number().int().min(MIN_QUESTIONS).max(MAX_QUESTIONS),
   durationMinutes: z.number().int().min(MIN_MINUTES).max(MAX_MINUTES),
