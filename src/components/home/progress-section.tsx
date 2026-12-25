@@ -3,23 +3,23 @@ import { ButtonLink } from "@/components/ui/button";
 import { Container, SectionHeading } from "@/components/ui/section";
 
 const STEPS = [
-  { n: "1", title: "Study", text: "Browse word cards with Bengali meanings, synonyms and antonyms." },
-  { n: "2", title: "Test", text: "Set your own question count and time, then answer under a countdown." },
-  { n: "3", title: "Understand", text: "Review every mistake with simple reasons and memory tips." },
-  { n: "4", title: "Improve", text: "Watch your accuracy rise with each new test." },
+  { n: "1", title: "Learn", text: "Study words, idioms and connectors with clear Bangla meanings and examples." },
+  { n: "2", title: "Practise", text: "Take timed tests, write your own sentences, translate and speak with the AI coaches." },
+  { n: "3", title: "Understand", text: "See each mistake, the corrected version and a simple reason why." },
+  { n: "4", title: "Improve", text: "Repeat with fresh randomized questions and watch your accuracy rise." },
 ];
 
 export function ProgressSection() {
   return (
-    <section id="progress" className="relative scroll-mt-20 overflow-hidden bg-ink-900 py-14 text-white sm:py-24">
+    <section id="how-it-works" className="relative scroll-mt-20 overflow-hidden bg-ink-900 py-14 text-white sm:py-24">
       <div className="dot-grid absolute inset-0" aria-hidden="true" />
       <Container className="relative grid items-center gap-10 sm:gap-12 lg:grid-cols-2">
         <div>
           <SectionHeading
             light
-            eyebrow="Learning progress"
-            title="See yourself getting sharper"
-            description="Every test you finish is saved on your device so you can watch your accuracy grow over time."
+            eyebrow="How it works"
+            title="A simple loop that builds your band score"
+            description="Learn, practise, understand, repeat. Your vocabulary test results are saved privately on your device, so you can watch your accuracy grow."
           />
           <ol className="mt-8 space-y-5 sm:mt-10">
             {STEPS.map((step) => (
@@ -35,7 +35,7 @@ export function ProgressSection() {
             ))}
           </ol>
           <div className="mt-8 sm:mt-10">
-            <ButtonLink href="/vocabulary?test=1" variant="gold" size="lg" className="w-full sm:w-auto">
+            <ButtonLink href="/practice" variant="gold" size="lg" className="w-full sm:w-auto">
               Take your first test
             </ButtonLink>
           </div>

@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { SpeakButton } from "@/components/ui/speak-button";
+import { VocabularySentences } from "@/components/vocabulary/vocabulary-sentences";
 import { cn } from "@/lib/cn";
 import type { VocabularyEntry } from "@/types/vocabulary";
 
@@ -83,6 +84,9 @@ export function VocabularyCard({
             <div>
               <h4 className="mb-2 text-[11px] font-bold uppercase tracking-[0.18em] text-ruby-500">Antonyms</h4>
               <Chips items={entry.antonyms} tone="ruby" />
+            </div>
+            <div className="border-t border-ink-900/5 pt-4">
+              <VocabularySentences wordId={entry.id} word={entry.word} />
             </div>
           </div>
         </div>

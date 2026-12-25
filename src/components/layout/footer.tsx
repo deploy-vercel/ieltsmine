@@ -8,18 +8,22 @@ const COLUMNS = [
     links: [
       { href: "/vocabulary", label: "Vocabulary" },
       { href: "/word-lab", label: "Word Lab" },
+      { href: "/expressions", label: "Expressions & Idioms" },
+      { href: "/connectors", label: "Connectors" },
+      { href: "/translation", label: "Translation Studio" },
       { href: "/writing", label: "Writing Coach" },
-      { href: "/#skills", label: "Listening" },
-      { href: "/#skills", label: "Reading" },
-      { href: "/#skills", label: "Writing & Speaking" },
+      { href: "/speaking", label: "Speaking Buddy" },
     ],
   },
   {
     title: "Practise",
     links: [
+      { href: "/practice", label: "All practice tests" },
       { href: "/vocabulary?test=1", label: "Vocabulary test" },
-      { href: "/#progress", label: "Your progress" },
-      { href: "/#features", label: "How it works" },
+      { href: "/expressions?tab=test", label: "Expressions & idioms test" },
+      { href: "/connectors?tab=test", label: "Connectors test" },
+      { href: "/writing?tab=translate", label: "Translation test" },
+      { href: "/#how-it-works", label: "How it works" },
     ],
   },
 ];
@@ -33,17 +37,17 @@ export function Footer() {
           <div className="col-span-2 md:col-span-1">
             <Logo light />
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-ink-400">
-              Dig deep into IELTS. Learn words with Bengali meanings, practise with smart randomized tests and
-              understand every mistake.
+              Dig deep into IELTS. Learn words, idioms and connectors with Bangla meanings, practise with randomized tests and
+              AI coaches, and understand every mistake.
             </p>
           </div>
           {COLUMNS.map((column) => (
             <div key={column.title}>
               <h3 className="text-xs font-bold uppercase tracking-[0.2em] text-ore-400">{column.title}</h3>
-              <ul className="mt-4 space-y-2.5">
+              <ul className="mt-3">
                 {column.links.map((link) => (
                   <li key={link.label}>
-                    <Link href={link.href} className="inline-block py-0.5 text-sm text-ink-200 transition-colors hover:text-gem-300">
+                    <Link href={link.href} className="inline-block py-2.5 text-sm text-ink-200 transition-colors hover:text-gem-300">
                       {link.label}
                     </Link>
                   </li>

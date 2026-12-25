@@ -34,7 +34,7 @@ export function QuestionPanel({
       <h1 className="mt-4 break-words font-display text-xl font-bold leading-snug min-[400px]:text-2xl sm:text-3xl">{question.prompt}</h1>
       {question.type === "sentence" && question.hint && (
         <details className="mt-3 rounded-xl bg-gem-50 px-4 py-3 text-sm ring-1 ring-gem-200">
-          <summary className="cursor-pointer font-semibold text-gem-700">Show Bangla hint</summary>
+          <summary className="-my-3 cursor-pointer py-3 font-semibold text-gem-700">Show Bangla hint</summary>
           <p className="bn mt-2 text-base leading-relaxed text-ink-900">{question.hint}</p>
         </details>
       )}

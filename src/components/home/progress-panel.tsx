@@ -14,7 +14,7 @@ export function ProgressPanel() {
     <div className="rounded-3xl border border-white/10 bg-ink-800/70 p-4 shadow-lift backdrop-blur min-[400px]:p-6 sm:p-8">
       <div className="flex flex-wrap items-start justify-between gap-3 sm:gap-4">
         <div>
-          <p className="text-xs font-bold uppercase tracking-[0.2em] text-ore-400">Your test history</p>
+          <p className="text-xs font-bold uppercase tracking-[0.2em] text-ore-400">Your vocabulary test history</p>
           <p className="mt-1 text-sm text-ink-200">Saved privately on this device.</p>
         </div>
         <ButtonLink href="/vocabulary?test=1" variant="gold" size="sm">

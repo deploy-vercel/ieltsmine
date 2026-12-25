@@ -9,9 +9,9 @@ export function VocabularyPreview({ words }: { words: VocabularyEntry[] | null }
       <Container>
         <div className="flex flex-col items-start gap-5 sm:flex-row sm:items-end sm:justify-between sm:gap-6">
           <SectionHeading
-            eyebrow="Vocabulary preview"
+            eyebrow="Fresh from the mine"
             title="Words worth their weight in band score"
-            description="A taste of what is waiting inside. Tap through to browse, search and test yourself."
+            description="Three random words from the library. Refresh the page for new ones, or browse, search and test yourself."
           />
           <ButtonLink href="/vocabulary" variant="dark">
             Explore all words →

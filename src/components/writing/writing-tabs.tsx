@@ -11,10 +11,10 @@ const TABS = [
   { id: "translate", label: "🔁 Translation test" },
   { id: "notes", label: "📒 My notes" },
 ] as const;
-type TabId = (typeof TABS)[number]["id"];
+export type TabId = (typeof TABS)[number]["id"];
 
-export function WritingTabs() {
-  const [tab, setTab] = useState<TabId>("check");
+export function WritingTabs({ initialTab = "check" }: { initialTab?: TabId }) {
+  const [tab, setTab] = useState<TabId>(initialTab);
 
   return (
     <div>

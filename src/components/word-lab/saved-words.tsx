@@ -69,7 +69,7 @@ export function SavedWords({ items, loading, loadError, onRetry, onDelete }: Sav
             onChange={(e) => setFilter(e.target.value)}
             placeholder="Search word, meaning or sentence…"
             aria-label="Search saved words"
-            className="h-11 w-full rounded-xl border-2 border-ink-900/10 bg-white px-4 text-base outline-none focus:border-gem-500 sm:w-72 sm:text-sm"
+            className="h-11 w-full rounded-xl border-2 border-ink-900/10 bg-white px-4 text-base outline-none focus:border-gem-500 sm:w-72"
           />
           <div className="flex rounded-xl border-2 border-ink-900/10 bg-white p-1" role="group" aria-label="Sort">
             {(["newest", "az"] as const).map((value) => (

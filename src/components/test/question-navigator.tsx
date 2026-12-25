@@ -15,7 +15,7 @@ export function QuestionNavigator({
 }) {
   return (
     <nav aria-label="Question navigator">
-      <ul className="grid grid-cols-6 gap-2 min-[400px]:grid-cols-8 sm:grid-cols-10 lg:grid-cols-5">
+      <ul className="grid grid-cols-[repeat(auto-fill,minmax(2.75rem,1fr))] gap-2 lg:grid-cols-5">
         {Array.from({ length: total }, (_, i) => (
           <li key={i}>
             <button
@@ -24,7 +24,7 @@ export function QuestionNavigator({
               aria-label={`Question ${i + 1}${answered[i] ? ", answered" : ", not answered"}`}
               aria-current={i === current ? "step" : undefined}
               className={cn(
-                "grid h-10 w-full place-items-center rounded-lg text-sm font-bold transition-colors",
+                "grid h-11 w-full place-items-center rounded-lg text-sm font-bold transition-colors",
                 i === current
                   ? "bg-ink-900 text-white ring-2 ring-ore-400"
                   : answered[i]

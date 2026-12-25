@@ -73,7 +73,7 @@ export function SavedTranslations({ items, loading, loadError, onRetry, onDelete
           onChange={(e) => setFilter(e.target.value)}
           placeholder="Search Bangla or English…"
           aria-label="Search saved translations"
-          className="h-11 w-full rounded-xl border-2 border-ink-900/10 bg-white px-4 text-base outline-none focus:border-gem-500 sm:w-72 sm:text-sm"
+          className="h-11 w-full rounded-xl border-2 border-ink-900/10 bg-white px-4 text-base outline-none focus:border-gem-500 sm:w-72"
         />
       </div>
 

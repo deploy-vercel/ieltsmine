@@ -15,33 +15,38 @@ export function Hero({ wordCount }: { wordCount: number | null }) {
             Built for Bangladeshi IELTS students
           </span>
           <h1 className="mt-5 font-display text-[2rem] font-bold leading-[1.1] tracking-tight sm:mt-6 sm:text-5xl sm:leading-[1.05] lg:text-6xl">
-            Dig deep. <span className="text-gem-300">Mine</span> the words that unlock a{" "}
-            <span className="relative whitespace-nowrap text-ore-400">higher band.</span>
+            Learn in Bangla. <span className="text-gem-300">Practise with AI.</span>{" "}
+            <span className="relative text-ore-400">Score higher.</span>
           </h1>
           <p className="mt-5 max-w-xl text-base leading-relaxed text-ink-200 sm:mt-6 sm:text-lg">
-            Learn IELTS vocabulary with Bengali meanings, synonyms and antonyms. Then test yourself with randomized
-            quizzes and see exactly why each mistake happened.
+            Everything you need for IELTS in one place: vocabulary, idioms and connectors with Bangla meanings, plus AI coaches
+            that fix your writing, speaking and translation, and show you exactly why each mistake happened.
           </p>
           <div className="mt-8 flex flex-col gap-4 sm:mt-9 sm:flex-row">
-            <ButtonLink href="/vocabulary" variant="gold" size="lg">
-              Start learning words
+            <ButtonLink href="/practice" variant="gold" size="lg">
+              Start practising free
             </ButtonLink>
-            <ButtonLink href="/vocabulary?test=1" variant="primary" size="lg">
-              Take a vocabulary test
+            <ButtonLink href="/vocabulary" variant="primary" size="lg">
+              Explore vocabulary
             </ButtonLink>
           </div>
-          <dl className="mt-10 grid max-w-md grid-cols-3 gap-3 border-t border-white/10 pt-6 sm:mt-12 sm:gap-6">
+          <p className="mt-4 text-sm text-ink-400">No sign-up needed. Open any tool and start in seconds.</p>
+          <dl className="mt-8 grid max-w-lg grid-cols-2 gap-x-4 gap-y-5 border-t border-white/10 pt-6 sm:mt-10 sm:grid-cols-4 sm:gap-6">
             <div className="min-w-0">
-              <dt className="text-xs text-ink-400">Words ready</dt>
+              <dt className="text-xs text-ink-400">Vocabulary words</dt>
               <dd className="font-display text-xl font-bold sm:text-2xl">{wordCount ? `${wordCount}+` : "—"}</dd>
             </div>
             <div className="min-w-0">
-              <dt className="text-xs text-ink-400">Question types</dt>
-              <dd className="font-display text-xl font-bold sm:text-2xl">5</dd>
+              <dt className="text-xs text-ink-400">Connectors</dt>
+              <dd className="font-display text-xl font-bold sm:text-2xl">200</dd>
             </div>
             <div className="min-w-0">
-              <dt className="text-xs text-ink-400">Feedback</dt>
-              <dd className="font-display text-xl font-bold leading-tight sm:text-2xl">Every miss</dd>
+              <dt className="text-xs text-ink-400">Expressions &amp; idioms</dt>
+              <dd className="font-display text-xl font-bold sm:text-2xl">170</dd>
+            </div>
+            <div className="min-w-0">
+              <dt className="text-xs text-ink-400">AI coaches</dt>
+              <dd className="font-display text-xl font-bold sm:text-2xl">3</dd>
             </div>
           </dl>
         </div>

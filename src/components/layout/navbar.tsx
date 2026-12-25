@@ -3,51 +3,43 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
+import { isRouteActive, NAV_GROUPS, PRACTICE_HREF } from "@/components/layout/nav-config";
+import { NavDropdown } from "@/components/layout/nav-dropdown";
 import { buttonClasses } from "@/components/ui/button";
 import { Logo } from "@/components/ui/logo";
 import { Container } from "@/components/ui/section";
 import { cn } from "@/lib/cn";
 
-const LINKS = [
-  { href: "/", label: "Home" },
-  { href: "/vocabulary", label: "Vocabulary" },
-  { href: "/word-lab", label: "Word Lab" },
-  { href: "/translation", label: "Translation" },
-  { href: "/writing", label: "Writing Coach" },
-  { href: "/speaking", label: "Speaking" },
-  { href: "/#skills", label: "Skills" },
-  { href: "/#progress", label: "Progress" },
-];
-
 export function Navbar() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
-
-  const isActive = (href: string) => (href === "/" ? pathname === "/" : !href.includes("#") && pathname.startsWith(href));
+  const close = () => setOpen(false);
+  const onPractice = isRouteActive(pathname, PRACTICE_HREF);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-ink-900/5 bg-paper/85 backdrop-blur-md">
-      <Container className="flex h-16 items-center justify-between">
+    <header className="sticky top-0 z-40 [@media(max-height:32rem)]:static border-b border-ink-900/5 bg-paper/85 backdrop-blur-md">
+      <Container className="flex h-16 items-center justify-between gap-4">
         <Logo />
 
         <nav className="hidden items-center gap-1 md:flex" aria-label="Main">
-          {LINKS.map((link) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              className={cn(
-                "rounded-lg px-3.5 py-2 text-sm font-semibold transition-colors",
-                isActive(link.href) ? "bg-ink-900 text-white" : "text-ink-700 hover:bg-ink-900/5",
-              )}
-            >
-              {link.label}
-            </Link>
+          <Link
+            href="/"
+            aria-current={pathname === "/" ? "page" : undefined}
+            className={cn(
+              "rounded-lg px-3.5 py-2 text-sm font-semibold transition-colors",
+              pathname === "/" ? "bg-ink-900 text-white" : "text-ink-700 hover:bg-ink-900/5",
+            )}
+          >
+            Home
+          </Link>
+          {NAV_GROUPS.map((group) => (
+            <NavDropdown key={group.id} group={group} pathname={pathname} />
           ))}
         </nav>
 
         <div className="hidden md:block">
-          <Link href="/vocabulary" className={buttonClasses("gold", "sm")}>
-            Start learning
+          <Link href={PRACTICE_HREF} aria-current={onPractice ? "page" : undefined} className={buttonClasses("gold", "sm")}>
+            Start Practice
           </Link>
         </div>
 
@@ -70,21 +62,39 @@ export function Navbar() {
           aria-label="Mobile"
         >
           <Container className="flex flex-col gap-1 py-3 pb-5">
-            {LINKS.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                onClick={() => setOpen(false)}
-                className={cn(
-                  "rounded-lg px-3 py-3 text-base font-semibold",
-                  isActive(link.href) ? "bg-ink-900 text-white" : "text-ink-700 hover:bg-ink-900/5",
-                )}
-              >
-                {link.label}
-              </Link>
+            <Link
+              href="/"
+              onClick={close}
+              className={cn(
+                "rounded-lg px-3 py-3 text-base font-semibold",
+                pathname === "/" ? "bg-ink-900 text-white" : "text-ink-700 hover:bg-ink-900/5",
+              )}
+            >
+              Home
+            </Link>
+            {NAV_GROUPS.map((group) => (
+              <div key={group.id} className="mt-2">
+                <p className="px-3 pb-1 text-xs font-bold uppercase tracking-[0.2em] text-gem-600">{group.label}</p>
+                {group.items.map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    onClick={close}
+                    className={cn(
+                      "flex items-center gap-3 rounded-lg px-3 py-2.5",
+                      isRouteActive(pathname, item.href) ? "bg-ink-900 text-white" : "text-ink-700 hover:bg-ink-900/5",
+                    )}
+                  >
+                    <span className="text-xl" aria-hidden="true">
+                      {item.icon}
+                    </span>
+                    <span className="text-base font-semibold">{item.label}</span>
+                  </Link>
+                ))}
+              </div>
             ))}
-            <Link href="/vocabulary" onClick={() => setOpen(false)} className={buttonClasses("gold", "md", "mt-2")}>
-              Start learning
+            <Link href={PRACTICE_HREF} onClick={close} className={buttonClasses("gold", "md", "mt-3")}>
+              Start Practice
             </Link>
           </Container>
         </nav>
@@ -92,3 +102,4 @@ export function Navbar() {
     </header>
   );
 }
+

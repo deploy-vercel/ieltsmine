@@ -48,7 +48,7 @@ export function TranslationSetup({ level, topic, onLevel, onTopic }: SetupProps)
           id="topic"
           value={topic}
           onChange={(e) => onTopic(e.target.value)}
-          className="mt-2 h-[46px] w-full min-w-0 rounded-xl border-2 border-ink-900/10 bg-white px-3 text-base font-semibold capitalize outline-none focus:border-gem-500 sm:text-sm"
+          className="mt-2 h-12 w-full min-w-0 rounded-xl border-2 border-ink-900/10 bg-white px-3 text-base font-semibold capitalize outline-none focus:border-gem-500"
         >
           {TOPICS.map((t) => (
             <option key={t} value={t}>

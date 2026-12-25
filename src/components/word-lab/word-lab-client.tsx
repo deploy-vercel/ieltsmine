@@ -75,7 +75,7 @@ export function WordLabClient() {
               spellCheck={false}
               disabled={busy}
               placeholder="e.g. mitigate"
-              className="h-14 w-full min-w-0 flex-1 rounded-xl border-2 border-ink-900/10 bg-paper px-4 text-lg font-semibold outline-none sm:text-xl focus:border-gem-500 focus:bg-white disabled:opacity-60"
+              className="h-14 w-full min-w-0 rounded-xl sm:flex-1 border-2 border-ink-900/10 bg-paper px-4 text-lg font-semibold outline-none sm:text-xl focus:border-gem-500 focus:bg-white disabled:opacity-60"
             />
             <Button type="submit" variant="primary" size="lg" disabled={busy || word.trim().length < 2}>
               {busy ? "Working…" : "Find & save"}

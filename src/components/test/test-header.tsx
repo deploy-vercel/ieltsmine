@@ -16,7 +16,7 @@ export function TestHeader({
   const low = remaining <= 60;
 
   return (
-    <div className="sticky top-16 z-30 -mx-4 border-b border-ink-900/5 bg-paper/95 px-4 py-2.5 backdrop-blur sm:mx-0 sm:rounded-2xl sm:border sm:px-5 sm:py-3">
+    <div className="sticky top-16 z-30 [@media(max-height:32rem)]:static -mx-4 border-b border-ink-900/5 bg-paper/95 px-4 py-2.5 backdrop-blur sm:mx-0 sm:rounded-2xl sm:border sm:px-5 sm:py-3">
       <div className="flex items-center justify-between gap-3 sm:gap-4">
         <p className="min-w-0 text-sm font-semibold text-ink-700">
           Question <b className="text-ink-900">{current + 1}</b> / {total}
