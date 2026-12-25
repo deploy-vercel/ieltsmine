@@ -7,7 +7,9 @@ export const metadata: Metadata = {
   description: "Check your English writing, see every mistake, get Bangla translations and Band 8–9 versions, and practise Bangla-to-English translation.",
 };
 
-export default function WritingPage() {
+export default async function WritingPage({ searchParams }: { searchParams: Promise<{ tab?: string }> }) {
+  const { tab } = await searchParams;
+  const initialTab = tab === "translate" || tab === "notes" ? tab : "check";
   return (
     <>
       <section className="relative overflow-hidden bg-ink-900 text-white">
@@ -26,7 +28,7 @@ export default function WritingPage() {
         </Container>
       </section>
       <Container className="max-w-4xl py-6 sm:py-12">
-        <WritingTabs />
+        <WritingTabs initialTab={initialTab} />
       </Container>
     </>
   );

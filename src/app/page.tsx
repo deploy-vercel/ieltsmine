@@ -1,7 +1,8 @@
 import { Features } from "@/components/home/features";
+import { FinalCta } from "@/components/home/final-cta";
 import { Hero } from "@/components/home/hero";
+import { PracticeTests } from "@/components/home/practice-tests";
 import { ProgressSection } from "@/components/home/progress-section";
-import { Skills } from "@/components/home/skills";
 import { VocabularyPreview } from "@/components/home/vocabulary-preview";
 import { countVocabulary, getRandomVocabulary } from "@/server/vocabulary/repository";
 import type { VocabularyEntry } from "@/types/vocabulary";
@@ -25,9 +26,10 @@ export default async function HomePage() {
     <>
       <Hero wordCount={count} />
       <Features />
-      <Skills />
+      <PracticeTests />
       <VocabularyPreview words={words} />
       <ProgressSection />
+      <FinalCta />
     </>
   );
 }

@@ -11,7 +11,7 @@ const bengali = Noto_Sans_Bengali({ subsets: ["bengali"], variable: "--font-beng
 export const metadata: Metadata = {
   title: { default: "IELTSMINE – Dig deep. Find your band score.", template: "%s · IELTSMINE" },
   description:
-    "IELTSMINE is a student-friendly IELTS preparation platform: learn vocabulary with Bengali meanings, practise with randomized tests and get clear feedback.",
+    "IELTSMINE is an IELTS preparation platform for Bangla speakers: learn vocabulary, idioms and connectors with Bangla meanings, take randomized tests, and get AI feedback on your writing, speaking and translation.",
 };
 
 export const viewport: Viewport = { themeColor: "#0b1b2b", width: "device-width", initialScale: 1 };
