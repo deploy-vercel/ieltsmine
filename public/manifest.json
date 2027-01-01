@@ -1,6 +1,6 @@
 
 {
-  "id": "ieltsmine-manifest",
+  "id": "/",
   "name": "IELTSMINE - IELTS Preparation",
   "short_name": "IELTSMINE",
   "description": "Your complete IELTS learning platform with Bangla support.",
@@ -12,6 +12,7 @@
   "theme_color": "#0b1b2b",
   "lang": "en",
   "categories": ["education", "productivity"],
+  "prefer_related_applications": false,
   "icons": [
     {
       "src": "/icons/icon-192.png",
