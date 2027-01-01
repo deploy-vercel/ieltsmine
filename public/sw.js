@@ -1,17 +1,20 @@
-
-const CACHE_NAME = "ieltsmine-v1";
-
 self.addEventListener("install", () => {
   self.skipWaiting();
 });
 
 self.addEventListener("activate", (event) => {
-  event.waitUntil(
-    (async () => {
-      await self.clients.claim();
-    })()
-  );
+  event.waitUntil(self.clients.claim());
 });
 
-// Let Next.js and the website handle network requests normally.
-// Avoid caching private or dynamic IELTSMINE data.
+self.addEventListener("fetch", (event) => {
+  const request = event.request;
+
+  if (
+    request.method !== "GET" ||
+    new URL(request.url).origin !== self.location.origin
+  ) {
+    return;
+  }
+
+  event.respondWith(fetch(request));
+});
